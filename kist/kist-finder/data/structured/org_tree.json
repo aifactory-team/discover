@@ -1,0 +1,772 @@
+{
+  "version": "2026-05-12",
+  "source_url": "https://kist.re.kr/ko/intro/organization-chart.do",
+  "last_built": "2026-05-11T23:05:16.984688+00:00",
+  "root": {
+    "id": "kist",
+    "name": "한국과학기술연구원",
+    "name_en": "Korea Institute of Science and Technology",
+    "type": "institute",
+    "url": "https://kist.re.kr/ko/index.do",
+    "children": [
+      {
+        "id": "org-차세대반도체연구소",
+        "name": "차세대반도체연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5721",
+        "children": [
+          {
+            "id": "org-반도체기술연구단",
+            "name": "반도체기술연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5707",
+            "children": []
+          },
+          {
+            "id": "org-양자기술연구단",
+            "name": "양자기술연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5708",
+            "children": []
+          },
+          {
+            "id": "org-초거대_계산_반도체_전략연구단",
+            "name": "초거대 계산 반도체 전략연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9021",
+            "children": []
+          },
+          {
+            "id": "org-사무국",
+            "name": "사무국",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9022",
+            "children": []
+          },
+          {
+            "id": "org-연구지원실",
+            "name": "연구지원실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5709",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-AI_로봇연구소",
+        "name": "AIㆍ로봇연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5021",
+        "children": [
+          {
+            "id": "org-인공지능연구단",
+            "name": "인공지능연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5113",
+            "children": []
+          },
+          {
+            "id": "org-휴머노이드연구단",
+            "name": "휴머노이드연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5126",
+            "children": []
+          },
+          {
+            "id": "org-연구지원실",
+            "name": "연구지원실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5127",
+            "children": []
+          },
+          {
+            "id": "org-피지컬AI연구단",
+            "name": "피지컬AI연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9025",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-기후_환경연구소",
+        "name": "기후ㆍ환경연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5905",
+        "children": [
+          {
+            "id": "org-기후탄소순환연구단",
+            "name": "기후탄소순환연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5955",
+            "children": []
+          },
+          {
+            "id": "org-물자원순환연구단",
+            "name": "물자원순환연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5906",
+            "children": []
+          },
+          {
+            "id": "org-청정대기센터",
+            "name": "청정대기센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5907",
+            "children": []
+          },
+          {
+            "id": "org-기후대기정책팀",
+            "name": "기후대기정책팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5908",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-청정수소융합연구소",
+        "name": "청정수소융합연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5211",
+        "children": [
+          {
+            "id": "org-수소_연료전지연구단",
+            "name": "수소ㆍ연료전지연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5212",
+            "children": []
+          },
+          {
+            "id": "org-수소에너지연구단",
+            "name": "수소에너지연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5213",
+            "children": []
+          },
+          {
+            "id": "org-고효율_고안전_청정수소_저장_활용_전략연구단",
+            "name": "고효율‧고안전 청정수소 저장‧활용 전략연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9023",
+            "children": []
+          },
+          {
+            "id": "org-사무국",
+            "name": "사무국",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9024",
+            "children": []
+          },
+          {
+            "id": "org-연구지원실",
+            "name": "연구지원실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5214",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-뇌과학연구소",
+        "name": "뇌과학연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5144",
+        "children": [
+          {
+            "id": "org-뇌질환연구단",
+            "name": "뇌질환연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5145",
+            "children": []
+          },
+          {
+            "id": "org-뇌융합연구단",
+            "name": "뇌융합연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5146",
+            "children": []
+          },
+          {
+            "id": "org-연구지원실",
+            "name": "연구지원실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5147",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-바이오_메디컬_융합연구본부",
+        "name": "바이오ㆍ메디컬 융합연구본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5056",
+        "children": [
+          {
+            "id": "org-바이오닉스연구센터",
+            "name": "바이오닉스연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5049",
+            "children": []
+          },
+          {
+            "id": "org-생체재료연구센터",
+            "name": "생체재료연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5048",
+            "children": []
+          },
+          {
+            "id": "org-의약소재연구센터",
+            "name": "의약소재연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5957",
+            "children": []
+          },
+          {
+            "id": "org-생체분자인식연구센터",
+            "name": "생체분자인식연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5956",
+            "children": []
+          },
+          {
+            "id": "org-화학생명융합연구센터",
+            "name": "화학생명융합연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5958",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-첨단소재_시스템연구본부",
+        "name": "첨단소재ㆍ시스템연구본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5069",
+        "children": [
+          {
+            "id": "org-극한물성소재연구센터",
+            "name": "극한물성소재연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5196",
+            "children": []
+          },
+          {
+            "id": "org-나노포토닉시스템연구센터",
+            "name": "나노포토닉시스템연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5198",
+            "children": []
+          },
+          {
+            "id": "org-전자융합소재연구센터",
+            "name": "전자융합소재연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5197",
+            "children": []
+          },
+          {
+            "id": "org-계산과학연구센터",
+            "name": "계산과학연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5059",
+            "children": []
+          },
+          {
+            "id": "org-지능_인터랙션연구센터",
+            "name": "지능ㆍ인터랙션연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5128",
+            "children": []
+          },
+          {
+            "id": "org-전통문화과학기술연구단",
+            "name": "전통문화과학기술연구단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5058",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-지속가능미래기술연구본부",
+        "name": "지속가능미래기술연구본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5771",
+        "children": [
+          {
+            "id": "org-청정에너지연구센터",
+            "name": "청정에너지연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5772",
+            "children": []
+          },
+          {
+            "id": "org-차세대태양전지연구센터",
+            "name": "차세대태양전지연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5773",
+            "children": []
+          },
+          {
+            "id": "org-에너지저장연구센터",
+            "name": "에너지저장연구센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5775",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-연구융합지원본부",
+        "name": "연구융합지원본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5151",
+        "children": [
+          {
+            "id": "org-도핑콘트롤센터",
+            "name": "도핑콘트롤센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5094",
+            "children": []
+          },
+          {
+            "id": "org-특성분석_데이터_센터",
+            "name": "특성분석ㆍ데이터 센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5961",
+            "children": []
+          },
+          {
+            "id": "org-기술융합지원센터",
+            "name": "기술융합지원센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5962",
+            "children": []
+          },
+          {
+            "id": "org-정보경영실",
+            "name": "정보경영실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6000",
+            "children": []
+          },
+          {
+            "id": "org-데이터정보팀",
+            "name": "데이터정보팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6001",
+            "children": []
+          },
+          {
+            "id": "org-사이버보안팀",
+            "name": "사이버보안팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6002",
+            "children": []
+          },
+          {
+            "id": "org-연구동물자원센터",
+            "name": "연구동물자원센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5088",
+            "children": []
+          },
+          {
+            "id": "org-마이크로나노펩센터",
+            "name": "마이크로나노펩센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5087",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-연구기획조정본부",
+        "name": "연구기획조정본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5871",
+        "children": [
+          {
+            "id": "org-연구개발실",
+            "name": "연구개발실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5880",
+            "children": []
+          },
+          {
+            "id": "org-기본사업운영팀",
+            "name": "기본사업운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5874",
+            "children": []
+          },
+          {
+            "id": "org-수탁사업운영팀",
+            "name": "수탁사업운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5875",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-기술정책연구소",
+        "name": "기술정책연구소",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5901",
+        "children": [
+          {
+            "id": "org-정책실",
+            "name": "정책실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5911",
+            "children": []
+          },
+          {
+            "id": "org-정책기획팀",
+            "name": "정책기획팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5912",
+            "children": []
+          },
+          {
+            "id": "org-연구기획_분석팀",
+            "name": "연구기획ㆍ분석팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5963",
+            "children": []
+          },
+          {
+            "id": "org-홍보전략실",
+            "name": "홍보전략실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6003",
+            "children": []
+          },
+          {
+            "id": "org-커뮤니케이션팀",
+            "name": "커뮤니케이션팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6004",
+            "children": []
+          },
+          {
+            "id": "org-가치혁신팀",
+            "name": "가치혁신팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6005",
+            "children": []
+          },
+          {
+            "id": "org-AIX전략실",
+            "name": "AIX전략실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6022",
+            "children": []
+          },
+          {
+            "id": "org-법무팀",
+            "name": "법무팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6023",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-대외협력본부",
+        "name": "대외협력본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=6008",
+        "children": [
+          {
+            "id": "org-글로벌전략실",
+            "name": "글로벌전략실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6009",
+            "children": []
+          },
+          {
+            "id": "org-국제협력팀",
+            "name": "국제협력팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6010",
+            "children": []
+          },
+          {
+            "id": "org-국제사업기획팀",
+            "name": "국제사업기획팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6024",
+            "children": []
+          },
+          {
+            "id": "org-학연협력실",
+            "name": "학연협력실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6012",
+            "children": []
+          },
+          {
+            "id": "org-학연운영팀",
+            "name": "학연운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6013",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-기술사업총괄본부",
+        "name": "기술사업총괄본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=6031",
+        "children": [
+          {
+            "id": "org-기술사업화실",
+            "name": "기술사업화실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5893",
+            "children": []
+          },
+          {
+            "id": "org-지식재산팀",
+            "name": "지식재산팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6020",
+            "children": []
+          },
+          {
+            "id": "org-기술사업전략팀",
+            "name": "기술사업전략팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6019",
+            "children": []
+          },
+          {
+            "id": "org-혁신기업협력센터",
+            "name": "혁신기업협력센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5785",
+            "children": []
+          },
+          {
+            "id": "org-홍릉강소특구사업단",
+            "name": "홍릉강소특구사업단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9009",
+            "children": []
+          },
+          {
+            "id": "org-사업기획팀",
+            "name": "사업기획팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9007",
+            "children": []
+          },
+          {
+            "id": "org-사업화지원팀",
+            "name": "사업화지원팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9006",
+            "children": []
+          },
+          {
+            "id": "org-대외협력지원팀",
+            "name": "대외협력지원팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=9005",
+            "children": []
+          },
+          {
+            "id": "org-서울바이오허브사업단",
+            "name": "서울바이오허브사업단",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5922",
+            "children": []
+          },
+          {
+            "id": "org-사업운영팀",
+            "name": "사업운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5923",
+            "children": []
+          },
+          {
+            "id": "org-성장지원팀",
+            "name": "성장지원팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5924",
+            "children": []
+          },
+          {
+            "id": "org-연구지원팀",
+            "name": "연구지원팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5926",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-경영지원본부",
+        "name": "경영지원본부",
+        "type": "headquarters",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5851",
+        "children": [
+          {
+            "id": "org-경영기획실",
+            "name": "경영기획실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5852",
+            "children": []
+          },
+          {
+            "id": "org-기획예산팀",
+            "name": "기획예산팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5853",
+            "children": []
+          },
+          {
+            "id": "org-수탁사업운영팀",
+            "name": "수탁사업운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5854",
+            "children": []
+          },
+          {
+            "id": "org-경영관리실",
+            "name": "경영관리실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5856",
+            "children": []
+          },
+          {
+            "id": "org-총무복지팀",
+            "name": "총무복지팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5857",
+            "children": []
+          },
+          {
+            "id": "org-인사경영팀",
+            "name": "인사경영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5858",
+            "children": []
+          },
+          {
+            "id": "org-구매_자산팀",
+            "name": "구매ㆍ자산팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5987",
+            "children": []
+          },
+          {
+            "id": "org-안전인프라실",
+            "name": "안전인프라실",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6014",
+            "children": []
+          },
+          {
+            "id": "org-안전보건팀",
+            "name": "안전보건팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6015",
+            "children": []
+          },
+          {
+            "id": "org-비상보안팀",
+            "name": "비상보안팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6016",
+            "children": []
+          },
+          {
+            "id": "org-건설관리팀",
+            "name": "건설관리팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6017",
+            "children": []
+          },
+          {
+            "id": "org-시설운영팀",
+            "name": "시설운영팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=6018",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-미래융합전략센터",
+        "name": "미래융합전략센터",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5950",
+        "children": [
+          {
+            "id": "org-미래융합전략센터",
+            "name": "미래융합전략센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5950",
+            "children": []
+          },
+          {
+            "id": "org-융합정책팀",
+            "name": "융합정책팀",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5952",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-안보기술사업단",
+        "name": "안보기술사업단",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5838",
+        "children": [
+          {
+            "id": "org-안보기술_T_F",
+            "name": "안보기술 T/F",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5839",
+            "children": []
+          },
+          {
+            "id": "org-미래국방_국가기술전략센터",
+            "name": "미래국방 국가기술전략센터",
+            "type": "team",
+            "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5809",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "org-KIST스쿨",
+        "name": "KIST스쿨",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=5740",
+        "children": []
+      },
+      {
+        "id": "org-Korea_Boston_Bridge_Center_설립_추진단",
+        "name": "Korea-Boston Bridge Center 설립 추진단",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=9020",
+        "children": []
+      },
+      {
+        "id": "org-양자기술활용_연구거점_사업단",
+        "name": "양자기술활용 연구거점 사업단",
+        "type": "research_institute",
+        "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&amp;ste=9030",
+        "children": []
+      }
+    ]
+  }
+}

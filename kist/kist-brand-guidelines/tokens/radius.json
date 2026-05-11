@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/css/*.css (KIST-authored)",
+    "extraction_date": "2026-05-12",
+    "revision": 2,
+    "revision_note": "PASS-2 update with raw CSS evidence. Pass-1 assumption (KIST is always sharp) is REVISED — the chrome IS mostly sharp but specific components use specific radii: 3px (16x) for small fills, 5px (7x) for medium controls, 4px (4x), 12px (3x), 20px (4x), 24px (3x), plus 100% (26x) and 50% (15x) for circular badges/dots. There's also a named CSS var --bd_radius01 referenced 2x."
+  },
+
+  "scale": {
+    "--kist-radius-none":   "0px",
+    "--kist-radius-xs":     "3px",
+    "--kist-radius-sm":     "4px",
+    "--kist-radius-md":     "5px",
+    "--kist-radius-lg":     "8px",
+    "--kist-radius-xl":     "12px",
+    "--kist-radius-2xl":    "20px",
+    "--kist-radius-3xl":    "24px",
+    "--kist-radius-pill":   "9999px",
+    "--kist-radius-circle": "50%",
+    "--kist-radius-full":   "100%"
+  },
+
+  "default": "--kist-radius-none",
+
+  "aliases": {
+    "none":   "--kist-radius-none",
+    "xs":     "--kist-radius-xs",
+    "sm":     "--kist-radius-sm",
+    "md":     "--kist-radius-md",
+    "lg":     "--kist-radius-lg",
+    "xl":     "--kist-radius-xl",
+    "2xl":    "--kist-radius-2xl",
+    "3xl":    "--kist-radius-3xl",
+    "pill":   "--kist-radius-pill",
+    "circle": "--kist-radius-circle",
+    "full":   "--kist-radius-full"
+  },
+
+  "evidence": [
+    { "value": "100%",  "frequency": 26, "where": "circular badges / avatar plates / icon plates" },
+    { "value": "3px",   "frequency": 16, "where": "small fill chips / tag pills (most common explicit non-circular radius)" },
+    { "value": "50%",   "frequency": 15, "where": "circular dots / smaller circular badges" },
+    { "value": "5px",   "frequency": 7,  "where": "medium fill controls" },
+    { "value": "0",     "frequency": 9,  "where": "explicit sharp override (radius:0 / radius: 0)" },
+    { "value": "4px",   "frequency": 6,  "where": "small controls" },
+    { "value": "20px",  "frequency": 4,  "where": "large pill buttons" },
+    { "value": "12px",  "frequency": 3,  "where": "card corners" },
+    { "value": "24px",  "frequency": 3,  "where": "larger card / pill" },
+    { "value": "7px",   "frequency": 3,  "where": "swiper pagination bullet active (43px wide pill)" },
+    { "value": "10px",  "frequency": 2 },
+    { "value": "11px",  "frequency": 2 },
+    { "value": "6px",   "frequency": 2 },
+    { "value": "50px",  "frequency": 1,  "where": "large pill" },
+    { "value": "var(--bd_radius01)", "frequency": 2, "note": "named CSS var referenced but defined inline per-board" }
+  ],
+
+  "interpretation": "KIST's shape language is MOSTLY sharp (default = 0) but uses 3-5px subtle rounding on small fills/chips and 100%/50% for fully circular badges (e.g., active swiper bullets become 43×7 pills). Avoid generic mid-radius like 8-16px."
+}

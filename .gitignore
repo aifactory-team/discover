@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.idea/
+.vscode/
+*.log
+
+# local-only workspace
+_workspace/
+_local/

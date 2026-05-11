@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/css/*.css (KIST-authored)",
+    "extraction_date": "2026-05-12",
+    "revision": 2,
+    "revision_note": "PASS-2 update. Pass-1 assumption (no shadows anywhere) is REVISED — the structural chrome is shadow-less but specific elevated components use soft drop shadows in the 7-22% alpha range. The KIST shadow language is: wide blur (14-36px), low alpha (0.07-0.22), small-to-medium offset (0-5px)."
+  },
+
+  "scale": {
+    "--kist-shadow-none":   "none",
+    "--kist-shadow-xs":     "0 0 36px 8px rgba(0, 0, 0, 0.07)",
+    "--kist-shadow-sm":     "1px 1px 14px 2px rgba(0, 0, 0, 0.17)",
+    "--kist-shadow-md":     "1px 1px 15px rgba(0, 0, 0, 0.17)",
+    "--kist-shadow-lg":     "2px 3px 7px rgba(0, 0, 0, 0.29)",
+    "--kist-shadow-xl":     "4px 4px 14px 3px rgba(0, 0, 0, 0.22)",
+    "--kist-shadow-2xl":    "5px 7px 20px rgba(0, 0, 0, 0.15)",
+    "--kist-shadow-popout": "3px 3px 20px 5px rgba(0, 0, 0, 0.19)",
+    "--kist-shadow-focus":  "0 0 0 3px rgba(224, 55, 16, 0.25)"
+  },
+
+  "default": "--kist-shadow-none",
+
+  "evidence": [
+    { "value": "none",                                        "frequency": 9, "where": "explicit reset (structural chrome stays flat)" },
+    { "value": "4px 4px 14px 3px rgba(0, 0, 0, 0.22)",         "frequency": 2 },
+    { "value": "2px 3px 7px rgba(0, 0, 0, 0.29)",              "frequency": 2 },
+    { "value": "1px 1px 15px rgba(0, 0, 0, 0.17)",             "frequency": 2 },
+    { "value": "0 0 36px 8px rgba(0, 0, 0, 0.07)",             "frequency": 2 },
+    { "value": "5px 7px 20px rgba(0, 0, 0, 0.15)",             "frequency": 1 },
+    { "value": "3px 3px 20px 5px rgba(0, 0, 0, 0.19)",         "frequency": 1 },
+    { "value": "1px 1px 20px rgba(0, 0, 0, 0.16)",             "frequency": 1 },
+    { "value": "1px 1px 20px 5px rgba(0, 0, 0, 0.11)",         "frequency": 1 },
+    { "value": "1px 1px 17px rgba(0, 0, 0, 0.15)",             "frequency": 1 },
+    { "value": "1px 1px 16px rgba(0, 0, 0, 0.2)",              "frequency": 1 },
+    { "value": "1px 1px 14px 2px rgba(0, 0, 0, 0.17)",         "frequency": 1 },
+    { "value": "0px 3px 12px 2px hsla(0, 0%, 0%, 0.1)",        "frequency": 1 }
+  ],
+
+  "focus_ring_design_note": "--kist-shadow-focus is derived from --kist-brand-primary (#E03710 at 25% alpha), matching the canonical brand identity color."
+}

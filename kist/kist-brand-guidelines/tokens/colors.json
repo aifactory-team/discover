@@ -1,0 +1,307 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/pages/*/computed.json + _workspace/01_raw/css/*.css (KIST-authored) + _workspace/02_assets/logos/*.png (PIL pixel sampling)",
+    "source_pages": ["index", "intro", "research", "notice", "intro_org", "promote"],
+    "source_css_files": ["main.css", "main-renew.css", "sub.css", "cms-common.css", "font.css", "60anniversary.css", "board.css", "board.common.css", "han-font.css", "cms.css"],
+    "extraction_date": "2026-05-12",
+    "revision": 3,
+    "revision_note": "PASS-2 (raw CSS mined). Confirmed --kist-brand-primary #E03710 is the CANONICAL brand: 152 occurrences in raw CSS + a named CSS variable --k_color01 defined in the site's own stylesheets + dominant color in 4 logo PNG variants + live h4 color/border on notice page. Added status colors (success green, danger red), full neutral gray scale, and the signature linear-gradient. Old aliases retained for back-compat."
+  },
+
+  "primary": {
+    "--kist-brand-primary": {
+      "value": "#E03710",
+      "raw": ["#e03710", "rgb(224, 55, 16)", "#DE3314 (logo_white)"],
+      "frequency": "152 occurrences in raw CSS + named CSS var (--k_color01) + 4 logo variants + live h4 styles",
+      "evidence": [
+        { "file": "css/main.css + sub.css + main-renew.css", "selector": "(many)",                "property": "color / background-color / border-color (152x)" },
+        { "file": "css/sub.css",                              "selector": "(unknown — var def)",  "property": "--k_color01: #e03710" },
+        { "file": "css/main-renew.css",  "selector": ".mainLeNotice button.on",                  "property": "color (#e03710)" },
+        { "file": "css/main-renew.css",  "selector": ".mainRiNews:before",                        "property": "background-color (#e03710)" },
+        { "file": "css/main-renew.css",  "selector": ".slide_control .swiper-pagination-bullet-active", "property": "background-color (#e03710)" },
+        { "file": "css/main-renew.css",  "selector": ".recruitNotice li span.on",                 "property": "background-color (#e03710)" },
+        { "file": "02_assets/logos/logo_main.png",     "source": "PIL dominant" },
+        { "file": "02_assets/logos/logo_main_on.png",  "source": "PIL dominant" },
+        { "file": "02_assets/logos/logo_popup.png",    "source": "PIL dominant" },
+        { "file": "pages/notice/computed.json",        "selector": "h4", "property": "color + border-color" }
+      ],
+      "role": "CANONICAL brand red — the KIST identity color, used on wordmark, active states, primary CTA highlights, swiper pagination",
+      "priority_boost": "logo_colors_found + named CSS var --k_color01 + 152 raw CSS hits"
+    },
+    "--kist-brand-primary-dark": {
+      "value": "#98260F",
+      "raw": ["#98260F"],
+      "frequency": "logo (60th anniversary shadow stop)",
+      "evidence": [
+        { "file": "02_assets/logos/logo_60anniversary.png", "source": "PIL — shadow stop of 3-tone gradient" }
+      ],
+      "role": "darker brand-red for emphasized text on light / hover/pressed of brand-primary"
+    },
+    "--kist-brand-primary-light": {
+      "value": "#E54125",
+      "raw": ["#E54125", "#e54125"],
+      "frequency": "logo (60th anniversary) + 6 occurrences in raw CSS",
+      "evidence": [
+        { "file": "02_assets/logos/logo_60anniversary.png", "source": "PIL — highlight stop" },
+        { "file": "css/60anniversary.css", "source": "raw CSS — 6 hits" }
+      ],
+      "role": "lighter brand-red for highlights, anniversary accents"
+    },
+    "--kist-brand-gradient-start": {
+      "value": "#FF7E00",
+      "raw": ["#ff7e00"],
+      "frequency": "signature linear-gradient start (3 occurrences)",
+      "evidence": [
+        { "file": "css/sub.css or main.css", "rule": "linear-gradient(right, #ff7e00 0%, #e03710 100%)" }
+      ],
+      "role": "orange start of the SIGNATURE KIST gradient (warm fire-glow effect: orange → brand red)"
+    },
+    "--kist-brand-coral": {
+      "value": "#EA6852",
+      "raw": ["rgba(234, 104, 82, 1)"],
+      "frequency": "1 linear-gradient overlay",
+      "evidence": [
+        { "file": "css/main-renew.css", "rule": "linear-gradient(180deg, rgba(234, 104, 82, 1) ...)" }
+      ],
+      "role": "coral/salmon fade overlay color (anniversary decoration)"
+    },
+    "--kist-ui-blue": {
+      "value": "#2A82D5",
+      "raw": ["#2a82d5"],
+      "frequency": "named CSS var --k_color1",
+      "evidence": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--k_color1" }
+      ],
+      "role": "interactive / link / informational blue (NOT a brand color — only used in interactive states)"
+    },
+    "--kist-ui-blue-hover": {
+      "value": "#1750A2",
+      "raw": ["#1750a2"],
+      "frequency": "named CSS var --hv_color",
+      "evidence": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--hv_color" }
+      ],
+      "role": "hover / pressed for --kist-ui-blue"
+    },
+    "--kist-ui-accent": {
+      "value": "#D84725",
+      "raw": ["#d84725", "rgb(216, 71, 37)"],
+      "frequency": "named CSS var --k_color2 + 30 raw CSS occurrences + observed on input borders",
+      "evidence": [
+        { "file": "css (named var)",     "selector": ":root", "property": "--k_color2 / --dot_color" },
+        { "file": "css (raw)",            "selector": "(30 hits)", "property": "color / background" },
+        { "file": "pages/index/computed.json", "selector": "input", "property": "border-color" }
+      ],
+      "role": "UI red — slightly muted brand-red variant used on form input borders and decorative dots"
+    }
+  },
+
+  "neutral": {
+    "--kist-ink": {
+      "value": "#000000",
+      "raw": ["#000", "rgb(0,0,0)"],
+      "frequency": "121 occurrences",
+      "evidence": [
+        { "file": "css (all)", "source": "121 raw hits + default color on all extracted selectors" }
+      ],
+      "role": "primary text / ink"
+    },
+    "--kist-text-strong": {
+      "value": "#333333",
+      "raw": ["#333"],
+      "frequency": "21 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "21 hits — likely strong body text on light bg" }],
+      "role": "strong body text (alternative to #000 for less harsh contrast)"
+    },
+    "--kist-text": {
+      "value": "#555555",
+      "raw": ["#555", "#555555"],
+      "frequency": "47 occurrences (29 + 18)",
+      "evidence": [{ "file": "css (raw)", "source": "47 hits — most-common body-text gray" }],
+      "role": "default body text gray (mid-strength)"
+    },
+    "--kist-text-muted": {
+      "value": "#666666",
+      "raw": ["#666"],
+      "frequency": "19 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "19 hits" }],
+      "role": "muted body text / secondary"
+    },
+    "--kist-text-subtle": {
+      "value": "#777777",
+      "raw": ["#777"],
+      "frequency": "7 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "7 hits" }],
+      "role": "subtle text / captions"
+    },
+    "--kist-muted": {
+      "value": "#808080",
+      "raw": ["rgb(128, 128, 128)"],
+      "frequency": "live CSS .btn bg — observed on ALL 5 sub-pages",
+      "evidence": [
+        { "file": "pages/intro/computed.json",     "selector": ".btn", "property": "background-color" },
+        { "file": "pages/research/computed.json",  "selector": ".btn", "property": "background-color" },
+        { "file": "pages/notice/computed.json",    "selector": ".btn", "property": "background-color" },
+        { "file": "pages/intro_org/computed.json", "selector": ".btn", "property": "background-color" },
+        { "file": "pages/promote/computed.json",   "selector": ".btn", "property": "background-color" }
+      ],
+      "role": "default disabled / secondary button fill"
+    },
+    "--kist-border": {
+      "value": "#CCCCCC",
+      "raw": ["#ccc"],
+      "frequency": "10 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "10 hits" }],
+      "role": "default border / outline"
+    },
+    "--kist-border-soft": {
+      "value": "#DDDDDD",
+      "raw": ["#ddd", "#dddddd"],
+      "frequency": "50 occurrences (26 + 24)",
+      "evidence": [{ "file": "css (raw)", "source": "50 hits — heaviest border color" }],
+      "role": "softer border / card edge / divider"
+    },
+    "--kist-divider": {
+      "value": "#C8C8C8",
+      "raw": ["rgb(200, 200, 200)", "#cbcbcb (alias)"],
+      "frequency": "footer top border + 8 raw hits",
+      "evidence": [
+        { "file": "pages/index/computed.json", "selector": "footer", "property": "border-color" },
+        { "file": "css (raw)", "source": "8 hits as #cbcbcb" }
+      ],
+      "role": "hairline divider / footer top rule"
+    },
+    "--kist-border-medium": {
+      "value": "#DCDCDC",
+      "raw": ["#dcdcdc"],
+      "frequency": "24 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "24 hits" }],
+      "role": "medium border between --kist-divider and --kist-border-soft"
+    },
+    "--kist-border-strong": {
+      "value": "#C4C4C4",
+      "raw": ["#c4c4c4"],
+      "frequency": "14 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "14 hits" }],
+      "role": "stronger border for emphasized boxes"
+    },
+    "--kist-warm-gray": {
+      "value": "#727069",
+      "raw": ["#727069"],
+      "frequency": "logo_popup text",
+      "evidence": [{ "file": "02_assets/logos/logo_popup.png", "source": "PIL — wordmark text in popup variant" }],
+      "role": "warm gray for secondary text near brand mark"
+    },
+    "--kist-surface": {
+      "value": "#FFFFFF",
+      "raw": ["#fff", "rgb(255,255,255)"],
+      "frequency": "235 occurrences (most-common color overall)",
+      "evidence": [{ "file": "css (all)", "source": "235 hits" }],
+      "role": "page/card surface"
+    },
+    "--kist-surface-dark": {
+      "value": "#000000",
+      "raw": ["#000000"],
+      "frequency": "logo_main_on bg plate",
+      "evidence": [{ "file": "02_assets/logos/logo_main_on.png", "source": "PIL" }],
+      "role": "dark logo plate / dark-mode surface"
+    },
+    "--kist-bg-soft": {
+      "value": "#F6F6F6",
+      "raw": ["#f6f6f6"],
+      "frequency": "23 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "23 hits — heaviest soft-bg gray" }],
+      "role": "soft background (section/card panel)"
+    },
+    "--kist-bg-softer": {
+      "value": "#F5F5F5",
+      "raw": ["#f5f5f5"],
+      "frequency": "13 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "13 hits" }],
+      "role": "slightly cooler soft background variant"
+    },
+    "--kist-bg-pale": {
+      "value": "#F0F0F0",
+      "raw": ["#f0f0f0"],
+      "frequency": "7 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "7 hits" }],
+      "role": "pale background for hover/inactive states"
+    },
+    "--kist-bg-fill": {
+      "value": "#E5E5E5",
+      "raw": ["#e5e5e5"],
+      "frequency": "18 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "18 hits" }],
+      "role": "filled background for chips / segmented controls"
+    },
+    "--kist-bg-fill-soft": {
+      "value": "#EBEBEB",
+      "raw": ["#ebebeb"],
+      "frequency": "7 occurrences",
+      "evidence": [{ "file": "css (raw)", "source": "7 hits" }],
+      "role": "softer fill variant"
+    }
+  },
+
+  "accent": {},
+
+  "status": {
+    "--kist-success": {
+      "value": "#0A8052",
+      "raw": ["#0a8052"],
+      "frequency": "6 occurrences — accessibility theme outlines + search result text + active pagination + active button",
+      "evidence": [
+        { "file": "css (ob-site theme)", "selector": ".bn-search01.type01 .b-total-wrap p span", "property": "color" },
+        { "file": "css (ob-site theme)", "selector": ".bn-list-common01.type01 .b-title-box a:focus", "property": "outline" },
+        { "file": "css (ob-site theme)", "selector": ".b-paging01.type01 .b-paging-wrap ul li a.active", "property": "background" },
+        { "file": "css (ob-site theme)", "selector": ".b-btn01.type01 ul li button.active", "property": "background-color" }
+      ],
+      "role": "success / positive — used in accessibility theme for emphasized counts + active selection states"
+    },
+    "--kist-danger": {
+      "value": "#FF0000",
+      "raw": ["#ff0000"],
+      "frequency": "7 occurrences — accessibility :focus outline color",
+      "evidence": [
+        { "file": "css (ob-site theme)", "selector": ".bn-list-* :focus", "property": "outline (3px solid)" }
+      ],
+      "role": "high-contrast focus outline (WCAG accessibility theme)"
+    }
+  },
+
+  "semantic_aliases": {
+    "--kist-cta":         "var(--kist-brand-primary)",
+    "--kist-link":        "var(--kist-ui-blue)",
+    "--kist-link-hover":  "var(--kist-ui-blue-hover)",
+    "--kist-focus-ring":  "0 0 0 3px color-mix(in srgb, var(--kist-brand-primary) 25%, transparent)"
+  },
+
+  "gradients": {
+    "--kist-gradient-signature": {
+      "value": "linear-gradient(to right, #FF7E00 0%, #E03710 100%)",
+      "raw": ["linear-gradient(right, #ff7e00 0%, #e03710 100%)", "linear-gradient(to right, #ff7e00 0%, #e03710 100%)"],
+      "frequency": "3 occurrences",
+      "role": "SIGNATURE KIST gradient (orange → brand-red, warm fire-glow) — the most distinctive visual identifier after the logo"
+    }
+  },
+
+  "aliases": [
+    { "canonical": "#E03710", "merged_from": ["#DE3314"], "reason": "±2 lightness noise within logo_white" },
+    { "canonical": "#C8C8C8", "merged_from": ["#CBCBCB"], "reason": "footer divider and footer-logo gray are visually identical (±3)" },
+    { "canonical": "#D84725", "merged_from": ["rgb(216, 71, 37)"] },
+    { "canonical": "#000000", "merged_from": ["rgb(0, 0, 0)", "#000"] },
+    { "canonical": "#FFFFFF", "merged_from": ["rgb(255, 255, 255)", "#fff"] },
+    { "canonical": "#DDDDDD", "merged_from": ["#ddd", "#dddddd"] },
+    { "canonical": "#555555", "merged_from": ["#555"] }
+  ],
+
+  "excluded_third_party": [
+    { "value": "#ff253a", "where": "inline FontAwesome .fa-layers-counter", "reason": "vendor FA CSS" },
+    { "value": "#eee",    "where": "inline FontAwesome .fa-border",          "reason": "vendor FA CSS" }
+  ],
+
+  "primary_color_disambiguation": {
+    "summary": "KIST has TWO red-orange values: #E03710 (canonical — 152 CSS hits + named --k_color01 + logo wordmark) and #D84725 (named --k_color2 — 30 CSS hits, used on input borders/dots/UI accents). Treat #E03710 as the identity color; #D84725 is its slightly-muted UI sibling.",
+    "blue_role": "#2A82D5 / #1750A2 are interactive/link colors only — defined as --k_color1 / --hv_color in the KIST CSS, NOT in the wordmark. KIST is a single-primary-color brand (red) with a secondary interactive blue."
+  }
+}

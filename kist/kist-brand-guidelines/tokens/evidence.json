@@ -1,0 +1,148 @@
+{
+  "_meta": {
+    "purpose": "Cross-reference: every color/typography token in colors.json + typography.json traces back to a (file, selector, property) tuple in the raw source.",
+    "revision": 2,
+    "revision_note": "Updated 2026-05-12 after kist-asset-collector reported logo pixel colors. --kist-brand-primary/-dark/-light added with logo evidence. CSS-var blue/red kept as --kist-ui-blue/--kist-ui-accent with original evidence. Legacy --kist-primary/-hover/-accent demoted to back-compat aliases.",
+    "raw_sources_consulted": [
+      "_workspace/01_raw/pages/index/computed.json (48 selectors, 19 with non-null computed, 4 CSS vars)",
+      "_workspace/01_raw/pages/index/index.html (inline <style> + linked stylesheet refs)",
+      "_workspace/02_assets/logos/logo_main.png (PIL pixel-frequency)",
+      "_workspace/02_assets/logos/logo_main_on.png (PIL)",
+      "_workspace/02_assets/logos/logo_popup.png (PIL)",
+      "_workspace/02_assets/logos/logo_white.png (PIL)",
+      "_workspace/02_assets/logos/logo_footer.png (PIL)",
+      "_workspace/02_assets/logos/logo_60anniversary.png (PIL)"
+    ],
+    "raw_sources_now_available_for_pass2": [
+      "_workspace/01_raw/pages/{intro,research,notice,intro_org,promote}/computed.json (T2 just completed)",
+      "_workspace/01_raw/css/*.css (T3 just completed — main-renew, main, cms-common, font, etc.)"
+    ]
+  },
+
+  "by_token": {
+    "--kist-brand-primary": {
+      "value": "#E03710",
+      "sources": [
+        { "file": "02_assets/logos/logo_main.png",    "source": "PIL dominant non-bg pixel" },
+        { "file": "02_assets/logos/logo_main_on.png", "source": "PIL dominant non-bg pixel" },
+        { "file": "02_assets/logos/logo_popup.png",   "source": "PIL dominant non-bg pixel" },
+        { "file": "02_assets/logos/logo_white.png",   "source": "PIL — #DE3314 (aliased)" }
+      ],
+      "confidence": "VERY HIGH (canonical wordmark color, consistent across 4 logo variants)"
+    },
+    "--kist-brand-primary-dark": {
+      "value": "#98260F",
+      "sources": [{ "file": "02_assets/logos/logo_60anniversary.png", "source": "PIL — shadow stop" }],
+      "confidence": "HIGH (anniversary variant gradient stop)"
+    },
+    "--kist-brand-primary-light": {
+      "value": "#E54125",
+      "sources": [{ "file": "02_assets/logos/logo_60anniversary.png", "source": "PIL — highlight stop" }],
+      "confidence": "HIGH (anniversary variant gradient stop)"
+    },
+    "--kist-ui-blue": {
+      "value": "#2A82D5",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--k_color1" }
+      ],
+      "confidence": "HIGH (KIST site's own CSS variable)"
+    },
+    "--kist-ui-blue-hover": {
+      "value": "#1750A2",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--hv_color" }
+      ],
+      "confidence": "HIGH (KIST site's own CSS variable, named for hover)"
+    },
+    "--kist-ui-accent": {
+      "value": "#D84725",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--k_color2" },
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "--dot_color" },
+        { "file": "pages/index/computed.json", "selector": "input", "property": "border-color" },
+        { "file": "pages/index/computed.json", "selector": "input[type=text]", "property": "border-color" }
+      ],
+      "confidence": "HIGH (CSS variable + 2 observed usages). Note: visually adjacent to --kist-brand-primary but not identical (#D84725 vs #E03710, ΔE ~5)."
+    },
+    "--kist-warm-gray": {
+      "value": "#727069",
+      "sources": [{ "file": "02_assets/logos/logo_popup.png", "source": "PIL — wordmark text in popup variant" }],
+      "confidence": "MEDIUM (single observation, but consistent with KIST footer/secondary text style)"
+    },
+    "--kist-surface-dark": {
+      "value": "#000000",
+      "sources": [{ "file": "02_assets/logos/logo_main_on.png", "source": "PIL — bg plate" }],
+      "confidence": "HIGH (used for dark-state header logo)"
+    },
+    "--kist-ink": {
+      "value": "#000000",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": ":root", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "html", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "body", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "header", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "nav", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "a", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "h1", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "p", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": ".btn", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": ".section", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": ".inner", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "footer", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": ".main", "property": "color" },
+        { "file": "pages/index/computed.json", "selector": "input", "property": "color" }
+      ],
+      "confidence": "HIGH (default text color across all major selectors)"
+    },
+    "--kist-surface": {
+      "value": "#FFFFFF",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": "body", "property": "background-color" },
+        { "file": "pages/index/computed.json", "selector": ".main", "property": "background-color" },
+        { "file": "pages/index/computed.json", "selector": "input", "property": "background-color" },
+        { "file": "pages/index/computed.json", "selector": "input[type=text]", "property": "background-color" },
+        { "file": "pages/index/computed.json", "selector": "button", "property": "color" }
+      ],
+      "confidence": "HIGH"
+    },
+    "--kist-divider": {
+      "value": "#C8C8C8",
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": "footer", "property": "border-color (top: rgb(200,200,200))" }
+      ],
+      "confidence": "MEDIUM — only 1 occurrence; may broaden once additional pages are crawled"
+    },
+
+    "--kist-font-sans": {
+      "sources": [
+        { "file": "pages/index/computed.json", "selectors_using_GmarketSans": ["body","header","nav","a","h1","p (fallback)","button (override)","input","input[type=text]","img","footer",".btn",".section",".inner",".main",".logo",".logo img"] }
+      ],
+      "confidence": "HIGH"
+    },
+    "--kist-font-display": {
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": "p", "property": "font-family", "value": "KIMM_Bold" }
+      ],
+      "confidence": "HIGH (distinct font face used only on <p> at display size 36px)"
+    },
+    "--kist-font-noto": {
+      "sources": [
+        { "file": "pages/index/computed.json", "selector": "button", "property": "font-family", "value": "notokr, sans-serif" }
+      ],
+      "confidence": "HIGH (only on <button> — likely Noto Korean fallback for icon glyphs)"
+    },
+
+    "--kist-fs-display":   { "value": "36px", "sources": [{ "selector": "p" }] },
+    "--kist-fs-icon":      { "value": "26px", "sources": [{ "selector": "button" }] },
+    "--kist-fs-input":     { "value": "20px", "sources": [{ "selector": "input" }, { "selector": "input[type=text]" }] },
+    "--kist-fs-body":      { "value": "16px", "sources": [{ "selector": "body" }, { "selector": "a" }, { "selector": "h1" }, { "selector": ".btn" }, { "selector": "header" }, { "selector": "footer" }, { "selector": ".main" }] }
+  },
+
+  "gaps_and_caveats": [
+    "Selectors .gnb, .btn-primary, .btn-secondary, .card, .hero, .tab, .breadcrumb, h2/h3/h4 were queried but returned null in computed.json (likely not present in DOM or no matching class). Will retry when additional pages arrive.",
+    "No box-shadow, gradient, transition, or radius values yet — all extracted selectors show shadow:none, radius:0. T5 will rely on external CSS in /_res/kist/ko/css/main-renew.css once T3 downloads it.",
+    "Letter-spacing universally 'normal' in this sample.",
+    "Status colors (success/warning/danger/info) NOT yet evidenced from KIST brand. Inline #ff253a is FontAwesome, excluded.",
+    "Primary brand color ambiguity check: --k_color1 (#2A82D5 blue) and --k_color2 (#D84725 red-orange) coexist as named brand vars. Treating blue as Primary (most semantically 'primary' for institutional/research brand + hover variant defined) and red-orange as Accent. If T2-pages show CTAs using --k_color2 dominantly, may revise."
+  ]
+}

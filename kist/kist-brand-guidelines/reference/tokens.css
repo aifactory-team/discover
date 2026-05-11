@@ -1,0 +1,205 @@
+/*
+ * KIST Design Tokens (Pass-2)
+ * Source:  https://www.kist.re.kr/
+ * Pages:   index, intro, research, notice, intro_org, promote
+ * CSS:     10 KIST-authored stylesheets (main, main-renew, sub, cms-common, font, 60anniversary, board, board.common, han-font, cms)
+ * Logos:   6 PNG variants (PIL pixel sampling)
+ * Extracted by: kist-design-token-extractor (T4 + T5 + pass-2)
+ * Evidence:     _workspace/02_tokens/{colors,typography,spacing,radius,shadows,effects,evidence}.json
+ *
+ * KIST identity at a glance:
+ *   - Primary red #E03710 (wordmark + 152 CSS hits + named --k_color01)
+ *   - Two secondary "ui" colors: #2A82D5 blue (links) and #D84725 muted-red (form borders)
+ *   - Signature linear-gradient: orange → red (#FF7E00 → #E03710)
+ *   - Shape language: mostly sharp (default radius 0); 3-5px for small fills; 100%/50% for circles
+ *   - Surface language: flat by default; soft 14-36px-blur shadows on elevated components
+ *   - Type: GmarketSans (UI) / KIMM_Bold (display 36-44px) / notokr (icon buttons)
+ */
+
+:root {
+  /* ============================================================
+   * BRAND COLORS — canonical KIST identity
+   * ============================================================ */
+  --kist-brand-primary:        #E03710;  /* KIST wordmark red (152 CSS hits + --k_color01) */
+  --kist-brand-primary-dark:   #98260F;  /* 60th-anniversary shadow stop                    */
+  --kist-brand-primary-light:  #E54125;  /* 60th-anniversary highlight stop                 */
+  --kist-brand-gradient-start: #FF7E00;  /* signature gradient warm orange                  */
+  --kist-brand-coral:          #EA6852;  /* coral fade overlay                              */
+
+  /* === Brand-adjacent UI colors (named site CSS vars) === */
+  --kist-ui-blue:        #2A82D5;       /* --k_color1 — interactive/link                    */
+  --kist-ui-blue-hover:  #1750A2;       /* --hv_color — hover for ui-blue                   */
+  --kist-ui-accent:      #D84725;       /* --k_color2/--dot_color — form border red         */
+
+  /* ============================================================
+   * SEMANTIC ALIASES
+   * ============================================================ */
+  --kist-cta:            var(--kist-brand-primary);
+  --kist-link:           var(--kist-ui-blue);
+  --kist-link-hover:     var(--kist-ui-blue-hover);
+
+  /* === Backwards-compatible aliases (DEPRECATED — kept for in-flight work) === */
+  --kist-primary:        var(--kist-ui-blue);
+  --kist-primary-hover:  var(--kist-ui-blue-hover);
+  --kist-accent:         var(--kist-ui-accent);
+
+  /* ============================================================
+   * STATUS COLORS
+   * ============================================================ */
+  --kist-success:        #0A8052;       /* accessibility theme active / search emphasis     */
+  --kist-danger:         #FF0000;       /* high-contrast :focus outline (WCAG theme)        */
+
+  /* ============================================================
+   * NEUTRAL — ink, text, surfaces, borders
+   * ============================================================ */
+  --kist-ink:            #000000;       /* primary text                                     */
+  --kist-text-strong:    #333333;       /* strong body text                                 */
+  --kist-text:           #555555;       /* default body gray (47 hits)                      */
+  --kist-text-muted:     #666666;
+  --kist-text-subtle:    #777777;
+  --kist-muted:          #808080;       /* default disabled .btn fill (5 sub-pages)         */
+  --kist-warm-gray:      #727069;       /* logo_popup wordmark text                         */
+  --kist-ink-bar:        #454444;       /* breadcrumb bar bg (.location in cms-common.css)  */
+
+  --kist-border:         #CCCCCC;
+  --kist-border-soft:    #DDDDDD;       /* 50 hits — heaviest border color                  */
+  --kist-border-medium:  #DCDCDC;
+  --kist-border-strong:  #C4C4C4;
+  --kist-divider:        #C8C8C8;       /* footer top rule                                  */
+
+  --kist-surface:        #FFFFFF;       /* 235 hits                                         */
+  --kist-surface-dark:   #000000;       /* logo_main_on dark plate                          */
+  --kist-bg-soft:        #F6F6F6;       /* primary soft section bg (23 hits)                */
+  --kist-bg-softer:      #F5F5F5;       /* sub-nav inactive .tab_wrap bg (13 hits)          */
+  --kist-bg-table-header:#F7F6F6;       /* cms table th bg (alias of bg-soft within ΔE 1)   */
+  --kist-bg-pale:        #F0F0F0;
+  --kist-bg-fill:        #E5E5E5;
+  --kist-bg-fill-soft:   #EBEBEB;
+
+  /* ============================================================
+   * GRADIENTS
+   * ============================================================ */
+  --kist-gradient-signature:  linear-gradient(to right, #FF7E00 0%, #E03710 100%);
+  --kist-gradient-coral-fade: linear-gradient(180deg, rgba(234, 104, 82, 1) 0%, transparent 100%);
+
+  /* ============================================================
+   * TYPOGRAPHY
+   * ============================================================ */
+  --kist-font-sans:      "GmarketSans", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --kist-font-display:   "KIMM_Bold",  "GmarketSans", "Apple SD Gothic Neo", sans-serif;
+  --kist-font-noto:      notokr, "Noto Sans KR", sans-serif;
+  --kist-font-nanum:     nanumgothic, "NG Bold", sans-serif;
+
+  --kist-fs-h1:          44px;   /* sub-page page-title                                     */
+  --kist-fs-display:     36px;   /* main-page hero <p>                                       */
+  --kist-fs-icon:        26px;   /* <button> icon glyphs                                     */
+  --kist-fs-h2:          24px;   /* section heading (20 raw hits)                            */
+  --kist-fs-h3:          20px;   /* card title / form input (56 raw hits)                    */
+  --kist-fs-lg:          18px;   /* emphasized body (116 raw hits — heaviest scale step)     */
+  --kist-fs-h4:          17px;   /* minor heading                                            */
+  --kist-fs-body:        16px;   /* BASE body / nav / btn / footer (146 raw hits)            */
+  --kist-fs-sm:          15px;   /* small body / form labels                                 */
+  --kist-fs-xs:          14px;   /* secondary text / captions (132 raw hits — 2nd-heaviest)  */
+  --kist-fs-2xs:         12px;
+  --kist-fs-input:       20px;
+
+  --kist-lh-h1:          44px;
+  --kist-lh-display:     47px;
+  --kist-lh-input:       43px;
+  --kist-lh-tight:       16px;
+  --kist-lh-normal:      1.5;
+
+  --kist-fw-regular:     400;
+  --kist-fw-medium:      500;
+  --kist-fw-bold:        700;
+
+  /* ============================================================
+   * SPACING — frequency-derived scale
+   * ============================================================ */
+  --kist-space-0:        0px;
+  --kist-space-1:        4px;
+  --kist-space-px:       5px;
+  --kist-space-2:        8px;
+  --kist-space-3:        10px;
+  --kist-space-4:        12px;
+  --kist-space-5:        15px;
+  --kist-space-6:        16px;
+  --kist-space-7:        20px;   /* KIST primary spacing unit (33 raw hits)                  */
+  --kist-space-8:        25px;
+  --kist-space-9:        30px;   /* KIST secondary spacing unit (15 raw hits)                */
+  --kist-space-10:       40px;
+  --kist-space-12:       48px;
+  --kist-space-16:       64px;
+  --kist-space-20:       80px;
+
+  /* === KIST layout-grid CSS vars (component-grid dims, not generic spacing) === */
+  --kist-h-gap:          30px;   /* --h_gap                                                  */
+  --kist-h-gap-half:     calc(var(--kist-h-gap) / 2);
+  --kist-h-gap-tight:    8px;    /* --h_gap01                                                */
+  --kist-h-box:          60px;   /* --h_box                                                  */
+  --kist-v-gap:          20px;   /* --v_gap                                                  */
+  --kist-v-gap-lg:       40px;   /* --v_gap02                                                */
+  --kist-box-w:          240px;  /* --box02                                                  */
+
+  /* ============================================================
+   * RADIUS
+   * ============================================================ */
+  --kist-radius-none:    0px;    /* DEFAULT — KIST is mostly sharp                           */
+  --kist-radius-xs:      3px;    /* small fill chips (16 hits)                               */
+  --kist-radius-sm:      4px;
+  --kist-radius-md:      5px;    /* medium fill controls (7 hits)                            */
+  --kist-radius-lg:      8px;
+  --kist-radius-xl:      12px;
+  --kist-radius-2xl:     20px;
+  --kist-radius-3xl:     24px;
+  --kist-radius-pill:    9999px;
+  --kist-radius-circle:  50%;
+  --kist-radius-full:    100%;   /* fully circular badges/avatars (26 hits)                  */
+
+  /* ============================================================
+   * SHADOWS — soft, wide-blur, low-alpha
+   * ============================================================ */
+  --kist-shadow-none:    none;
+  --kist-shadow-xs:      0 0 36px 8px rgba(0, 0, 0, 0.07);
+  --kist-shadow-sm:      1px 1px 14px 2px rgba(0, 0, 0, 0.17);
+  --kist-shadow-md:      1px 1px 15px rgba(0, 0, 0, 0.17);
+  --kist-shadow-lg:      2px 3px 7px rgba(0, 0, 0, 0.29);
+  --kist-shadow-xl:      4px 4px 14px 3px rgba(0, 0, 0, 0.22);
+  --kist-shadow-2xl:     5px 7px 20px rgba(0, 0, 0, 0.15);
+  --kist-shadow-popout:  3px 3px 20px 5px rgba(0, 0, 0, 0.19);
+  --kist-shadow-card:    2px 2px 14px -4px rgba(0, 0, 0, 0.2);  /* notice card (.notice_slide li) — main page sole card-elevation exception */
+  --kist-shadow-focus:   0 0 0 3px rgba(224, 55, 16, 0.25);
+
+  /* ============================================================
+   * TRANSITIONS
+   * ============================================================ */
+  --kist-transition-base:   all 500ms ease;          /* 17 hits — most used                  */
+  --kist-transition-smooth: all 500ms ease-in-out;   /* 15 hits                              */
+  --kist-transition-quick:  all 300ms ease;          /* 25 hits combined                     */
+  --kist-transition-fast:   all 200ms ease-in-out;
+  --kist-transition-snap:   all 100ms ease;
+  --kist-transition-color:  color 750ms ease-in-out;
+
+  /* ============================================================
+   * FILTERS
+   * ============================================================ */
+  --kist-blur-sm:        blur(4px);
+  --kist-blur-md:        blur(8px);
+  --kist-blur-lg:        blur(16px);
+
+  /* ============================================================
+   * OPACITY
+   * ============================================================ */
+  --kist-opacity-disabled: 0.4;
+  --kist-opacity-muted:    0.7;
+
+  /* ============================================================
+   * Z-INDEX
+   * ============================================================ */
+  --kist-z-base:         1;
+  --kist-z-dropdown:     100;
+  --kist-z-sticky:       500;
+  --kist-z-header:       1111;
+  --kist-z-modal:        2000;
+  --kist-z-toast:        3000;
+}

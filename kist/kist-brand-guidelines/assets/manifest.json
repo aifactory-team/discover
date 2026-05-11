@@ -1,0 +1,806 @@
+{
+  "generated_at": "2026-05-11T15:03:13+00:00",
+  "source": "https://kist.re.kr/",
+  "collected_by": "kist-asset-collector (T6/T7)",
+  "notes": "메인 + 5개 서브페이지(intro/research/notice/intro_org/promote) 통합. 브랜드 자산만 (PII/콘텐츠 이미지 제외). KIST-LLNL.jpg는 연구시설 사진이라 제외.",
+  "asset_count": 40,
+  "roles": [
+    "board-icon-dropdown",
+    "board-icon-pagination",
+    "board-icon-search",
+    "breadcrumb-depart",
+    "breadcrumb-home",
+    "certification-mark",
+    "favicon",
+    "favicon-cms-fallback",
+    "footer-logo-mono",
+    "logo-large-light-bg",
+    "popup-logo-mini",
+    "primary-logo-color",
+    "primary-logo-color-on-dark",
+    "research-domain-icon",
+    "social-icon",
+    "special-60th-anniversary",
+    "ui-icon-chevron",
+    "ui-icon-clamp-off",
+    "ui-icon-clamp-on",
+    "ui-icon-close",
+    "ui-icon-control",
+    "ui-icon-link",
+    "ui-icon-search",
+    "ui-icon-sitemap"
+  ],
+  "assets": [
+    {
+      "path": "logos/logo_60anniversary.png",
+      "source_url": "https://www.kist.re.kr/_res/kist/ko/img/main/pop_60logo.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 23936,
+      "dimensions": {
+        "width": 457,
+        "height": 323
+      },
+      "hash": "sha256:2573eba6fae9fc6fc2705ec5d624ca13657564f0d90bf9b2ba23fcb956b99ef1",
+      "role": "special-60th-anniversary",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": "#E54125",
+        "variants": [
+          "#E54125",
+          "#98260F",
+          "#E14024"
+        ],
+        "neutral": [
+          "#6D6964"
+        ]
+      }
+    },
+    {
+      "path": "logos/logo_footer.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_logo.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 6137,
+      "dimensions": {
+        "width": 224,
+        "height": 53
+      },
+      "hash": "sha256:a07375f3205923a4d0b0806ab0108bea9851ec69812c1595c87fa807cb59414c",
+      "role": "footer-logo-mono",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": null,
+        "variants": [],
+        "neutral": [
+          "#CBCBCB"
+        ]
+      }
+    },
+    {
+      "path": "logos/logo_main.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/logo.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 6614,
+      "dimensions": {
+        "width": 219,
+        "height": 52
+      },
+      "hash": "sha256:8e0c6138ef41057d4cf7a731dad56803d3e90611cac87b3cc97ae8e1cf86c492",
+      "role": "primary-logo-color",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": "#E03710",
+        "variants": [
+          "#E03710"
+        ],
+        "neutral": [
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "path": "logos/logo_main_on.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/logo_on.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 5181,
+      "dimensions": {
+        "width": 219,
+        "height": 52
+      },
+      "hash": "sha256:2b1bb01da14f10b81272c43b05fabeee4421eb5835c8a877d46e4d1637ada972",
+      "role": "primary-logo-color-on-dark",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": "#E03710",
+        "variants": [
+          "#E03710"
+        ],
+        "neutral": [
+          "#000000"
+        ]
+      }
+    },
+    {
+      "path": "logos/logo_popup.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/img_popLogo.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 3772,
+      "dimensions": {
+        "width": 145,
+        "height": 35
+      },
+      "hash": "sha256:cadf44578c4e598d220ea128081b9299fabb406cd3f8a3e3f30d3bf92873875a",
+      "role": "popup-logo-mini",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": "#E03710",
+        "variants": [
+          "#E03710"
+        ],
+        "neutral": [
+          "#727069"
+        ]
+      }
+    },
+    {
+      "path": "logos/logo_white.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/main/logo_wh.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 12936,
+      "dimensions": {
+        "width": 600,
+        "height": 120
+      },
+      "hash": "sha256:3eec8f226c530e9c6c85ea6fb96ec37f6237f83f4ed66721c7a71a8fdbf4bc8b",
+      "role": "logo-large-light-bg",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "observed_colors": {
+        "primary": "#DE3314",
+        "variants": [
+          "#DE3314"
+        ],
+        "neutral": [
+          "#FFFFFF"
+        ]
+      }
+    },
+    {
+      "path": "icons/ico_blog.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_blog.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 2114,
+      "dimensions": {
+        "width": 16,
+        "height": 20
+      },
+      "hash": "sha256:2d4198208a234f9fcaf1778724ec6f7e60bd883a3e5d416d7c6eb92b4c0e0b0c",
+      "role": "ui-icon-link",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/ico_depth.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_depth.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1754,
+      "dimensions": {
+        "width": 13,
+        "height": 7
+      },
+      "hash": "sha256:aaf5f58f6294df6217e4f02b9f0c479ef5d6d25f46c07ce199f7aba071ef2bbf",
+      "role": "ui-icon-chevron",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/ico_facebook.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_facebook.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1852,
+      "dimensions": {
+        "width": 11,
+        "height": 21
+      },
+      "hash": "sha256:d89fbda222d91f865ef61c60b8ef579ee2627d9850552e0b76ec013130a1d097",
+      "role": "ui-icon-link",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/ico_insta.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_insta.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 2351,
+      "dimensions": {
+        "width": 22,
+        "height": 22
+      },
+      "hash": "sha256:904ceb2a48aaece2f24d32f6689bfb9d25ab3b904f5a765a203846f30ef84388",
+      "role": "ui-icon-link",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/ico_youtube.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_youtube.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1964,
+      "dimensions": {
+        "width": 25,
+        "height": 18
+      },
+      "hash": "sha256:8ab03a101b67838e58c2fa8e519936e91c7da50259ab74105df5ad96df895763",
+      "role": "ui-icon-link",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/mark_ieco_award.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_mark02.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 5061,
+      "dimensions": {
+        "width": 34,
+        "height": 47
+      },
+      "hash": "sha256:b53e9e972b206d78e19760155cb3d76dc8b23bceadaa58a580287a1163c07195",
+      "role": "certification-mark",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/mark_web_accessibility.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_mark01.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 9001,
+      "dimensions": {
+        "width": 68,
+        "height": 46
+      },
+      "hash": "sha256:1943b89cb4636740391d1b63a1af3929bbeed2f302e7d28ed07f3545e11d2fb8",
+      "role": "certification-mark",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/mark_web_award.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_mark03.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 5473,
+      "dimensions": {
+        "width": 36,
+        "height": 48
+      },
+      "hash": "sha256:5aca6b17bced7aa109b14861b5a9513fb9b59ebe2836f15bd5398a0b8cba132f",
+      "role": "certification-mark",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/slide_pause.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/main/slide_pause.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1712,
+      "dimensions": {
+        "width": 9,
+        "height": 11
+      },
+      "hash": "sha256:0fd9654297fd3c4eb1bac72bee2a8ee299b89da449c1f177e2ae7bd1f8c7e964",
+      "role": "ui-icon-control",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/slide_play.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/main/slide_play.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1794,
+      "dimensions": {
+        "width": 9,
+        "height": 11
+      },
+      "hash": "sha256:e7ff4dceea1f64d92327cadd1244042cef31e8244be2d2038f5762300119cdb0",
+      "role": "ui-icon-control",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/social_facebook.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_sns01.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1966,
+      "dimensions": {
+        "width": 12,
+        "height": 24
+      },
+      "hash": "sha256:6491af21c37d6b21370706cd6cea7b9f74cff68963e6f0b9c8d8c6dc737e1094",
+      "role": "social-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/social_instagram.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_sns03.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 2162,
+      "dimensions": {
+        "width": 22,
+        "height": 22
+      },
+      "hash": "sha256:2877dae228f6f45246e46fd4271f76b8b5ce1762a815a9be9ddd10b1ef22a008",
+      "role": "social-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/social_naverblog.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_sns04.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 2031,
+      "dimensions": {
+        "width": 16,
+        "height": 20
+      },
+      "hash": "sha256:9246ded055431cbcb88eaedf7a2805424dc30e9ad150fd6f7ebba7951896e595",
+      "role": "social-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/social_youtube.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ft_sns02.png",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/png",
+      "size_bytes": 1946,
+      "dimensions": {
+        "width": 25,
+        "height": 18
+      },
+      "hash": "sha256:0e255bae9fc87c60cdb4a3b637370a9b69d65300bdbe117e76a17bd60e746f4e",
+      "role": "social-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/svg_search.svg",
+      "source_url": "inline://kist.re.kr/ko/index.do",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/svg+xml",
+      "size_bytes": 593,
+      "dimensions": null,
+      "hash": "sha256:c9865993532f6516b73c3d4dad922288eb48a4e310edaf2b2cfd122cc877a41e",
+      "role": "ui-icon-search",
+      "extracted_from": "inline-svg",
+      "status": "ok"
+    },
+    {
+      "path": "icons/svg_times.svg",
+      "source_url": "inline://kist.re.kr/ko/index.do",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/svg+xml",
+      "size_bytes": 662,
+      "dimensions": null,
+      "hash": "sha256:39568e67f6d0a8a5266f44d31cef83fdfae0e73a7f1ccda60783483fd769fd1b",
+      "role": "ui-icon-close",
+      "extracted_from": "inline-svg",
+      "status": "ok"
+    },
+    {
+      "path": "favicons/favicon.ico",
+      "source_url": "https://kist.re.kr/_res/kist/ko/etc/favicon.ico",
+      "fetched_at": "2026-05-11T14:59:27+00:00",
+      "mime": "image/vnd.microsoft.icon",
+      "size_bytes": 1150,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "hash": "sha256:2a8d163c3aab00412fee51a4f39b183f8f9d591d22a39290863e0056ac9bdd26",
+      "role": "favicon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_home.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/icon/icon_home.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1169,
+      "dimensions": {
+        "width": 17,
+        "height": 17
+      },
+      "hash": "sha256:49c7f5a6ff71df58aab602542c2cf49b3df0b72dbdd67c5a95762b55894bcce8",
+      "role": "breadcrumb-home",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_email.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/icon/icon_email.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1230,
+      "dimensions": {
+        "width": 21,
+        "height": 14
+      },
+      "hash": "sha256:b76970dcf0db583b256bab530690c8acf447aba0a937f55f95f9049530bee7ef",
+      "role": "ui-icon-link",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_semiconductor_common_01.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_common_semiconductor_01.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 2230,
+      "dimensions": {
+        "width": 57,
+        "height": 50
+      },
+      "hash": "sha256:a7aa07e6b3037c66adad774679ef90c02655b8fde3973a7cef1914b946c27488",
+      "role": "research-domain-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_semiconductor_common_02.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_common_semiconductor_02.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 2281,
+      "dimensions": {
+        "width": 57,
+        "height": 54
+      },
+      "hash": "sha256:0c919ec0ced4a3a0234e2908443c529ec3f05ee4897427f2855440d0f999fbf7",
+      "role": "research-domain-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_semiconductor_common_03.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_common_semiconductor_03.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1949,
+      "dimensions": {
+        "width": 57,
+        "height": 46
+      },
+      "hash": "sha256:4afda75f1206cc4b353524115f2e8c15fb9e8dc60075b02d6c0a7f141d3172af",
+      "role": "research-domain-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_semiconductor_01.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_semiconductor_01.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1822,
+      "dimensions": {
+        "width": 46,
+        "height": 55
+      },
+      "hash": "sha256:67fbbed43d191dec74c985577f0be9885d0329b64c0532929b8df0b844353843",
+      "role": "research-domain-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_semiconductor_02.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_semiconductor_02.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 2773,
+      "dimensions": {
+        "width": 56,
+        "height": 56
+      },
+      "hash": "sha256:1b1bb09f5546fd33e33c2391484d1904d2278439766e50daeb81e2b99ccf047e",
+      "role": "research-domain-icon",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_depart_home.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_depart_home.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1153,
+      "dimensions": {
+        "width": 19,
+        "height": 16
+      },
+      "hash": "sha256:b382cf8cc9802ec68d5a93354676c3109f8176283570c52c0074bc0e71c70801",
+      "role": "breadcrumb-depart",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_clampDown_off.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/icon/icon_clampDown_off.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1284,
+      "dimensions": {
+        "width": 18,
+        "height": 18
+      },
+      "hash": "sha256:d05d51a28199c31ef36745107d4721661bdd0416a4bbf9ecb59dca531bf6226e",
+      "role": "ui-icon-clamp-off",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_clampDown_on.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/icon/icon_clampDown_on.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1227,
+      "dimensions": {
+        "width": 18,
+        "height": 18
+      },
+      "hash": "sha256:21ea358164b630dfdf123500395a0e3dcfc35ecd6f03177921e04584671424a7",
+      "role": "ui-icon-clamp-on",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/icon_btnClose.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/sub/icon/icon_btnClose.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1160,
+      "dimensions": {
+        "width": 19,
+        "height": 18
+      },
+      "hash": "sha256:7297e1a049e0eea93e7bf55b2c63673fb4ec4b6b8235061c6e07f6df6859e11a",
+      "role": "ui-icon-close",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/ico_site.png",
+      "source_url": "https://kist.re.kr/_res/kist/ko/img/common/ico_site.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1615,
+      "dimensions": {
+        "width": 7,
+        "height": 4
+      },
+      "hash": "sha256:860295cfccf27997f695bb3bcc757af547b99a5abeff1d3c68f632971cfd3957",
+      "role": "ui-icon-sitemap",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/board_icon_clampDown.png",
+      "source_url": "https://kist.re.kr/_res/kist/_share/img/board/icon_clampDown.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1047,
+      "dimensions": {
+        "width": 10,
+        "height": 7
+      },
+      "hash": "sha256:16684d262d49603185db6091dfd0e1fa6bc079181f42266547b5e31946040c5a",
+      "role": "board-icon-dropdown",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/board_icon_finder.png",
+      "source_url": "https://kist.re.kr/_res/kist/_share/img/board/icon_finder.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1312,
+      "dimensions": {
+        "width": 20,
+        "height": 20
+      },
+      "hash": "sha256:0cd53aeb6a12c4739da177c0b1d63dd399fb42119a6df0d66897b9ef9436749d",
+      "role": "board-icon-search",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/board_icon_clampNext.png",
+      "source_url": "https://kist.re.kr/_res/kist/_share/img/board/icon_clampNext.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 981,
+      "dimensions": {
+        "width": 5,
+        "height": 10
+      },
+      "hash": "sha256:27c915bc2bd8cb21c377773301dd54ed7fc69d4a13911991952cc0edea459407",
+      "role": "board-icon-pagination",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "icons/board_icon_clampLast.png",
+      "source_url": "https://kist.re.kr/_res/kist/_share/img/board/icon_clampLast.png",
+      "fetched_at": "2026-05-11T15:01:42+00:00",
+      "mime": "image/png",
+      "size_bytes": 1018,
+      "dimensions": {
+        "width": 9,
+        "height": 10
+      },
+      "hash": "sha256:a017b4aab12b29f2dc580e2aee493f164b294432646c9eda3ec55afe25afd215",
+      "role": "board-icon-pagination",
+      "extracted_from": "url-download",
+      "status": "ok"
+    },
+    {
+      "path": "favicons/favicon_cms.ico",
+      "source_url": "https://kist.re.kr/_res/_common/img/favicon.ico",
+      "fetched_at": "2026-05-11T15:03:13+00:00",
+      "mime": "image/vnd.microsoft.icon",
+      "size_bytes": 1150,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "hash": "sha256:fb8174fd32c3f6a770927a9b68ba986e98bcd69946018a803fd2b7958a943464",
+      "role": "favicon-cms-fallback",
+      "extracted_from": "url-download",
+      "status": "ok",
+      "notes": "KIST CMS 공통 favicon. 404 페이지에서도 동일 확인. 기본 favicon.ico와 별도 디자인."
+    }
+  ],
+  "fonts": {
+    "note": "폰트 파일은 LICENSE 사유로 본 디렉토리에 다운로드하지 않음. 메타데이터만 기록. 라이선스: LICENSE_NOTICE.md 참조.",
+    "families": {
+      "NotoKr": [
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-bold.ttf",
+          "filename": "notokr-bold.ttf"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-bold.woff",
+          "filename": "notokr-bold.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-bold.woff2",
+          "filename": "notokr-bold.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-demilight.ttf",
+          "filename": "notokr-demilight.ttf"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-demilight.woff",
+          "filename": "notokr-demilight.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-demilight.woff2",
+          "filename": "notokr-demilight.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-light.ttf",
+          "filename": "notokr-light.ttf"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-light.woff",
+          "filename": "notokr-light.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-light.woff2",
+          "filename": "notokr-light.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-medium.ttf",
+          "filename": "notokr-medium.ttf"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-medium.woff",
+          "filename": "notokr-medium.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-medium.woff2",
+          "filename": "notokr-medium.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-regular.ttf",
+          "filename": "notokr-regular.ttf"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-regular.woff",
+          "filename": "notokr-regular.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/_share/etc/notokr-regular.woff2",
+          "filename": "notokr-regular.woff2"
+        }
+      ],
+      "GmarketSans": [
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/GmarketSansBold.woff",
+          "filename": "GmarketSansBold.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/GmarketSansLight.woff",
+          "filename": "GmarketSansLight.woff"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/GmarketSansMedium.woff",
+          "filename": "GmarketSansMedium.woff"
+        }
+      ],
+      "KIMM_Bold": [
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/KIMM_Bold.woff2",
+          "filename": "KIMM_Bold.woff2"
+        }
+      ],
+      "MaterialIcons": [
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-icons-outlined.woff2",
+          "filename": "material-icons-outlined.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-icons-regular.woff2",
+          "filename": "material-icons-regular.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-icons-round.woff2",
+          "filename": "material-icons-round.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-icons-sharp.woff2",
+          "filename": "material-icons-sharp.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-icons-two-tone.woff2",
+          "filename": "material-icons-two-tone.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-symbols-outlined.woff2",
+          "filename": "material-symbols-outlined.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-symbols-rounded.woff2",
+          "filename": "material-symbols-rounded.woff2"
+        },
+        {
+          "url": "https://kist.re.kr/_res/kist/ko/etc/material-symbols-sharp.woff2",
+          "filename": "material-symbols-sharp.woff2"
+        }
+      ]
+    },
+    "total_urls": 27
+  }
+}

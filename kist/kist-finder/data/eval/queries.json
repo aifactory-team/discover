@@ -1,0 +1,19 @@
+{
+  "version": "2026-05-12",
+  "note": "kist-finder-improver 평가용 쿼리 시드. evaluator가 라운드마다 ground-truth를 인덱스로 검증·갱신.",
+  "queries": [
+    {"q": "이제현", "cat": "person_name", "gt_people": ["person-이제현-AIX전략실"], "notes": "AIX전략실 책임연구원(실장)"},
+    {"q": "양자컴퓨팅", "cat": "topic", "gt_dept": ["양자기술연구단"], "top1_role_must_be": ["단장","실장","그룹장","책임연구원"]},
+    {"q": "양자역학", "cat": "topic", "gt_dept": ["양자기술연구단"], "top1_role_must_be": ["단장","실장","그룹장"], "notes": "thesaurus 보강 필요(영문 quantum optics ↔ 한글 양자역학)"},
+    {"q": "이차전지", "cat": "topic", "gt_dept_substr": ["에너지저장","배터리"], "top1_role_must_be": ["단장","센터장","실장","책임연구원"]},
+    {"q": "단백질 구조", "cat": "topic", "gt_dept_substr": ["바이오","의약","단백질","천연물"], "notes": "현재 department로 오판"},
+    {"q": "AIX전략실", "cat": "department", "gt_people_count": 4, "gt_people_min": 3},
+    {"q": "AI", "cat": "topic", "gt_top1_dept_substr": "AIX"},
+    {"q": "인공지능", "cat": "topic", "gt_top_dept_substr": ["AIX","인공지능"]},
+    {"q": "로봇", "cat": "topic", "gt_dept_substr": ["휴머노이드","로봇","지능형"], "top1_role_must_be": ["단장","책임연구원"]},
+    {"q": "탄소중립", "cat": "topic", "gt_dept_substr": ["기후","탄소","환경"]},
+    {"q": "뇌과학", "cat": "topic", "gt_top_dept_substr": "뇌과학"},
+    {"q": "수소", "cat": "topic", "gt_dept_substr": ["수소","연료전지"]},
+    {"q": "탱고 댄스", "cat": "topic", "expected_empty": true, "notes": "도메인 외 — 0건이 정답"}
+  ]
+}

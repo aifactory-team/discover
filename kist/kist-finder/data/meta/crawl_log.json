@@ -1,0 +1,22 @@
+{
+  "runs": [
+    {
+      "run_id": "run-2026-05-11T14:58:34.921963+00:00",
+      "started_at": "2026-05-11T14:52:16Z",
+      "completed_at": "2026-05-11T14:58:34.921963+00:00",
+      "pages_fetched": 2,
+      "pages_in_total_queue": 215,
+      "wave": "targeted-name-search",
+      "queried_name": "이제현",
+      "errors": [],
+      "ttl_days": 30,
+      "note": "Cold-start targeted build via Google site-search + direct fetch of KIST contact page. Full org build deferred — extend with /kist-finder refresh later."
+    }
+  ],
+  "last_index_built": "2026-05-11T23:05:17.463358+00:00",
+  "stats": {
+    "top_level_units": 19,
+    "people": 1346,
+    "keyword_entries": 3978
+  }
+}

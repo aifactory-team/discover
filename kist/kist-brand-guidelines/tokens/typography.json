@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/pages/*/computed.json + _workspace/01_raw/css/*.css (raw frequency analysis)",
+    "source_pages": ["index", "intro", "research", "notice", "intro_org", "promote"],
+    "extraction_date": "2026-05-12",
+    "revision": 2,
+    "revision_note": "PASS-2 update with full font-size frequency distribution. Real KIST type scale (raw CSS hits): 14px(132), 16px(146), 18px(116), 15px(64), 20px(56), 17px(23), 24px(20), 12px(14), plus computed 26/36/44px from sub-pages."
+  },
+
+  "font_families": {
+    "--kist-font-sans": {
+      "value": "\"GmarketSans\", \"Apple SD Gothic Neo\", \"Malgun Gothic\", system-ui, sans-serif",
+      "raw_observations": ["GmarketSans (8 declarations)", "Apple SD Gothic Neo (system fallback at :root)"],
+      "role": "primary UI/body font — GmarketSans (Korean geometric sans by Gmarket)"
+    },
+    "--kist-font-display": {
+      "value": "\"KIMM_Bold\", \"GmarketSans\", \"Apple SD Gothic Neo\", sans-serif",
+      "raw_observations": ["KIMM_Bold (9 declarations)"],
+      "role": "display / headline typeface (Korean Institute of Machinery & Materials)"
+    },
+    "--kist-font-noto": {
+      "value": "notokr, \"Noto Sans KR\", sans-serif",
+      "raw_observations": ["notokr (5)", "notokr, sans-serif (4)"],
+      "role": "icon / button glyph font + secondary text"
+    },
+    "--kist-font-nanum": {
+      "value": "nanumgothic, \"NG Bold\", sans-serif",
+      "raw_observations": ["'NG Bold' (3)", "nanumgothic (1)", "nanumgothicextrabold (1)"],
+      "role": "secondary Korean font for board/legacy content"
+    }
+  },
+
+  "scale": {
+    "--kist-fs-h1":      { "value": "44px", "line_height": "44px", "weight": "700", "role": "page-title H1 on sub-pages", "evidence": "h2 on intro/research/notice/intro_org/promote" },
+    "--kist-fs-display": { "value": "36px", "line_height": "47px", "weight": "500", "role": "hero display headline", "evidence": "<p> on index" },
+    "--kist-fs-icon":    { "value": "26px", "weight": "400", "role": "icon-button glyph size", "evidence": "<button> on index" },
+    "--kist-fs-h2":      { "value": "24px", "frequency": "20 raw CSS hits", "role": "section heading" },
+    "--kist-fs-h3":      { "value": "20px", "frequency": "56 raw CSS hits", "role": "card title / form input text" },
+    "--kist-fs-lg":      { "value": "18px", "frequency": "116 raw CSS hits — heaviest scale step", "role": "emphasized body / list item" },
+    "--kist-fs-h4":      { "value": "17px", "frequency": "23 raw CSS hits", "role": "minor heading" },
+    "--kist-fs-body":    { "value": "16px", "frequency": "146 raw CSS hits + default computed", "role": "BASE body text / nav / button / footer" },
+    "--kist-fs-sm":      { "value": "15px", "frequency": "64 raw CSS hits", "role": "small body / form labels" },
+    "--kist-fs-xs":      { "value": "14px", "frequency": "132 raw CSS hits — 2nd-heaviest", "role": "secondary text / captions / meta" },
+    "--kist-fs-2xs":     { "value": "12px", "frequency": "14 raw CSS hits", "role": "tiny captions / legal text" },
+    "--kist-fs-input":   { "value": "20px", "line_height": "43px", "role": "form input text" }
+  },
+
+  "weights": {
+    "--kist-fw-regular": { "value": 400 },
+    "--kist-fw-medium":  { "value": 500 },
+    "--kist-fw-bold":    { "value": 700 }
+  },
+
+  "line_heights": {
+    "--kist-lh-h1":      { "value": "44px", "ratio_at_44px": 1.0 },
+    "--kist-lh-display": { "value": "47px", "ratio_at_36px": 1.305 },
+    "--kist-lh-input":   { "value": "43px", "ratio_at_20px": 2.15 },
+    "--kist-lh-tight":   { "value": "16px", "ratio_at_16px": 1.0 },
+    "--kist-lh-normal":  { "value": "1.5",  "role": "default body reading rhythm" }
+  },
+
+  "font_files": {
+    "_note": "27 font URLs identified by kist-web-investigator at _workspace/01_raw/fonts_inventory.json",
+    "loaded": [
+      "GmarketSans (Light / Medium / Bold) — woff/woff2/ttf",
+      "NotoKR (5 weights) — woff/woff2/ttf",
+      "KIMM_Bold",
+      "Material Icons family"
+    ]
+  },
+
+  "letter_spacing": {
+    "--kist-tracking-normal": "normal",
+    "_note": "No custom letter-spacing observed in extracted selectors"
+  }
+}

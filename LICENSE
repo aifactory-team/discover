@@ -1,0 +1,41 @@
+MIT License
+
+Copyright (c) 2026 AI Factory
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THIRD-PARTY ASSETS NOTICE
+=========================
+This repository's MIT license covers the skill definitions, configuration,
+documentation, and orchestration code authored by the AI Factory team.
+
+Third-party assets bundled within individual skill directories — including but
+not limited to organizational logos, icons, official document templates, and
+structured directories derived from public organization websites — remain the
+property of their respective rights holders. Each skill directory contains a
+LICENSE_NOTICE.md describing the third-party assets it includes and the
+restrictions that apply.
+
+In particular:
+- Korean Institute of Science and Technology (KIST) logos, icons, photos,
+  presentation templates, and the personnel directory dataset embedded under
+  kist/ are the property of KIST. They are bundled for visual reference and
+  search convenience only; redistribution outside this repository, or use in
+  KIST-branded official deliverables without prior KIST authorization, is not
+  permitted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

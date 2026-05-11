@@ -1,0 +1,19 @@
+{
+  "completed_at": "2026-05-11T15:11:29.790Z",
+  "counts": {
+    "fetched": 195,
+    "cached": 3,
+    "blocked": 0,
+    "failed": 0,
+    "error": 1
+  },
+  "total": 199,
+  "failures": [
+    {
+      "slug": "ko_intro_key-contacts__sty_DC_ste_5049",
+      "status": "error",
+      "url": "https://kist.re.kr/ko/intro/key-contacts.do?sty=DC&ste=5049",
+      "error": "CLI timeout"
+    }
+  ]
+}

@@ -1,0 +1,433 @@
+{
+  "round": 1,
+  "completed_at": "2026-05-11T15:34:43.935953+00:00",
+  "thesaurus_entries": 14,
+  "queries": [
+    {
+      "q": "이제현",
+      "expected_cat": "person_name",
+      "predicted_cat": "person_name",
+      "top5": [
+        {
+          "name": "이제현",
+          "dept": "AIX전략실",
+          "score": 0.865
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "recall@1": 1,
+        "recall@3": 1,
+        "recall@5": 1,
+        "mrr": 1.0
+      }
+    },
+    {
+      "q": "양자컴퓨팅",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "문성욱",
+          "dept": "양자기술연구단",
+          "score": 0.835
+        },
+        {
+          "name": "이정현",
+          "dept": "양자기술연구단",
+          "score": 0.805
+        },
+        {
+          "name": "홍석민",
+          "dept": "반도체기술연구단",
+          "score": 0.805
+        },
+        {
+          "name": "안대환",
+          "dept": "양자기술연구단",
+          "score": 0.805
+        },
+        {
+          "name": "이재학",
+          "dept": "양자기술연구단",
+          "score": 0.805
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_recall@1": 1,
+        "dept_recall@3": 1,
+        "dept_recall@5": 1,
+        "top1_role_match": 1
+      }
+    },
+    {
+      "q": "양자역학",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [],
+      "metrics": {
+        "classification_correct": true,
+        "dept_recall@1": 0,
+        "dept_recall@3": 0,
+        "dept_recall@5": 0
+      }
+    },
+    {
+      "q": "이차전지",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "정훈기",
+          "dept": "에너지저장연구센터",
+          "score": 0.915
+        },
+        {
+          "name": "정경윤",
+          "dept": "지속가능미래기술연구본부장실",
+          "score": 0.885
+        },
+        {
+          "name": "최지원",
+          "dept": "전자융합소재연구센터",
+          "score": 0.835
+        },
+        {
+          "name": "곽순종",
+          "dept": "차세대태양전지연구센터",
+          "score": 0.835
+        },
+        {
+          "name": "유정근",
+          "dept": "에너지저장연구센터",
+          "score": 0.835
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_substr@1": 1,
+        "dept_substr@3": 1,
+        "dept_substr@5": 1,
+        "top1_role_match": 1
+      }
+    },
+    {
+      "q": "단백질 구조",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "안형준",
+          "dept": "의약소재연구센터",
+          "score": 0.835
+        },
+        {
+          "name": "이경은",
+          "dept": "특성분석ㆍ데이터센터",
+          "score": 0.835
+        },
+        {
+          "name": "신상철",
+          "dept": "기술융합지원센터",
+          "score": 0.795
+        },
+        {
+          "name": "안미영",
+          "dept": "특성분석ㆍ데이터센터",
+          "score": 0.765
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_substr@1": 1,
+        "dept_substr@3": 1,
+        "dept_substr@5": 1
+      }
+    },
+    {
+      "q": "AIX전략실",
+      "expected_cat": "department",
+      "predicted_cat": "department",
+      "top5": [
+        {
+          "name": "이제현",
+          "dept": "AIX전략실",
+          "score": 0.895
+        },
+        {
+          "name": "한상수",
+          "dept": "계산과학연구센터",
+          "score": 0.895
+        },
+        {
+          "name": "임화섭",
+          "dept": "인공지능연구단",
+          "score": 0.895
+        },
+        {
+          "name": "이삼규",
+          "dept": "연구지원실(AI)",
+          "score": 0.895
+        },
+        {
+          "name": "유병현",
+          "dept": "지능ㆍ인터랙션연구센터",
+          "score": 0.895
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "count_match": 1
+      }
+    },
+    {
+      "q": "AI",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "이제현",
+          "dept": "AIX전략실",
+          "score": 0.915
+        },
+        {
+          "name": "한상수",
+          "dept": "계산과학연구센터",
+          "score": 0.915
+        },
+        {
+          "name": "임화섭",
+          "dept": "인공지능연구단",
+          "score": 0.915
+        },
+        {
+          "name": "이삼규",
+          "dept": "연구지원실(AI)",
+          "score": 0.915
+        },
+        {
+          "name": "유병현",
+          "dept": "지능ㆍ인터랙션연구센터",
+          "score": 0.915
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "top1_dept_substr_match": 1
+      }
+    },
+    {
+      "q": "인공지능",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "이제현",
+          "dept": "AIX전략실",
+          "score": 0.915
+        },
+        {
+          "name": "한상수",
+          "dept": "계산과학연구센터",
+          "score": 0.915
+        },
+        {
+          "name": "임화섭",
+          "dept": "인공지능연구단",
+          "score": 0.915
+        },
+        {
+          "name": "이삼규",
+          "dept": "연구지원실(AI)",
+          "score": 0.915
+        },
+        {
+          "name": "유병현",
+          "dept": "지능ㆍ인터랙션연구센터",
+          "score": 0.915
+        }
+      ],
+      "metrics": {
+        "classification_correct": true
+      }
+    },
+    {
+      "q": "로봇",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "이종원",
+          "dept": "휴머노이드연구단",
+          "score": 0.915
+        },
+        {
+          "name": "이이수",
+          "dept": "휴머노이드연구단",
+          "score": 0.835
+        },
+        {
+          "name": "임세혁",
+          "dept": "인공지능연구단",
+          "score": 0.835
+        },
+        {
+          "name": "김강건",
+          "dept": "휴머노이드연구단",
+          "score": 0.835
+        },
+        {
+          "name": "김도익",
+          "dept": "휴머노이드연구단",
+          "score": 0.835
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_substr@1": 1,
+        "dept_substr@3": 1,
+        "dept_substr@5": 1,
+        "top1_role_match": 1
+      }
+    },
+    {
+      "q": "탄소중립",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "김진영",
+          "dept": "기후ㆍ환경연구소장실",
+          "score": 0.875
+        },
+        {
+          "name": "조준묵",
+          "dept": "기후대기정책팀",
+          "score": 0.805
+        },
+        {
+          "name": "김경환",
+          "dept": "기후탄소순환연구단",
+          "score": 0.805
+        },
+        {
+          "name": "박창의",
+          "dept": "기후탄소순환연구단",
+          "score": 0.805
+        },
+        {
+          "name": "성미경",
+          "dept": "기후탄소순환연구단",
+          "score": 0.805
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_substr@1": 1,
+        "dept_substr@3": 1,
+        "dept_substr@5": 1
+      }
+    },
+    {
+      "q": "뇌과학",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "이돈재",
+          "dept": "연구지원실(뇌과학)",
+          "score": 0.915
+        },
+        {
+          "name": "임윤섭",
+          "dept": "지능ㆍ인터랙션연구센터",
+          "score": 0.835
+        },
+        {
+          "name": "최지현",
+          "dept": "뇌질환연구단",
+          "score": 0.835
+        },
+        {
+          "name": "고혜영",
+          "dept": "뇌질환연구단",
+          "score": 0.805
+        },
+        {
+          "name": "김태곤",
+          "dept": "뇌융합연구단",
+          "score": 0.805
+        }
+      ],
+      "metrics": {
+        "classification_correct": true
+      }
+    },
+    {
+      "q": "수소",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [
+        {
+          "name": "유성종",
+          "dept": "수소ㆍ연료전지연구단",
+          "score": 0.74
+        },
+        {
+          "name": "윤경중",
+          "dept": "수소에너지소재연구단",
+          "score": 0.74
+        },
+        {
+          "name": "김용관",
+          "dept": "연구지원실(수소)",
+          "score": 0.74
+        },
+        {
+          "name": "장성철",
+          "dept": "기술융합지원센터",
+          "score": 0.74
+        },
+        {
+          "name": "김용민",
+          "dept": "수소ㆍ연료전지연구단",
+          "score": 0.66
+        }
+      ],
+      "metrics": {
+        "classification_correct": true,
+        "dept_substr@1": 1,
+        "dept_substr@3": 1,
+        "dept_substr@5": 1
+      }
+    },
+    {
+      "q": "탱고 댄스",
+      "expected_cat": "topic",
+      "predicted_cat": "topic",
+      "top5": [],
+      "metrics": {
+        "classification_correct": true,
+        "empty_correct": true
+      }
+    }
+  ],
+  "aggregate": {
+    "classification_correct": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "mrr": 1.0,
+    "dept_recall@1": 0.5,
+    "dept_recall@3": 0.5,
+    "dept_recall@5": 0.5,
+    "top1_role_match": 1.0,
+    "dept_substr@1": 1.0,
+    "dept_substr@3": 1.0,
+    "dept_substr@5": 1.0,
+    "count_match": 1.0,
+    "top1_dept_substr_match": 1.0,
+    "empty_correct": 1.0
+  }
+}

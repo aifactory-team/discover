@@ -1,0 +1,78 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/css/*.css (KIST-authored)",
+    "extraction_date": "2026-05-12",
+    "revision": 2,
+    "revision_note": "PASS-2 update with raw CSS frequencies. Real transitions are 500ms (32 hits) and 300ms (25 hits). Signature linear-gradient discovered."
+  },
+
+  "gradients": {
+    "--kist-gradient-signature": {
+      "value": "linear-gradient(to right, #FF7E00 0%, #E03710 100%)",
+      "frequency": 3,
+      "role": "SIGNATURE KIST gradient (orange → brand-red, warm fire-glow). The most distinctive visual identifier after the logo."
+    },
+    "--kist-gradient-coral-fade": {
+      "value": "linear-gradient(180deg, rgba(234, 104, 82, 1) 0%, transparent 100%)",
+      "frequency": 1,
+      "role": "vertical coral fade for image overlays / hero captions (anniversary asset)"
+    }
+  },
+
+  "transitions": {
+    "--kist-transition-base": {
+      "value": "all 500ms ease",
+      "raw_observation": "transition:all .5s ease (17 hits) — KIST's most-used duration"
+    },
+    "--kist-transition-smooth": {
+      "value": "all 500ms ease-in-out",
+      "raw_observation": "transition:all .5s ease-in-out (15 hits)"
+    },
+    "--kist-transition-quick": {
+      "value": "all 300ms ease",
+      "raw_observation": "transition: 0.3s (13) + transition: all 0.3s (12) = 25 hits"
+    },
+    "--kist-transition-fast": {
+      "value": "all 200ms ease-in-out",
+      "raw_observation": "transition:all .2s ease-in-out (4) + transition: all 0.2s (4)"
+    },
+    "--kist-transition-snap": {
+      "value": "all 100ms ease",
+      "raw_observation": "transition:all .1s ease (3 hits)"
+    },
+    "--kist-transition-color": {
+      "value": "color 750ms ease-in-out",
+      "raw_observation": "transition: color 0.75s ease-in-out (2 hits) — long color crossfade"
+    }
+  },
+
+  "filters": {
+    "_status": "no blur/filter values found in extracted KIST CSS",
+    "scale": {
+      "--kist-blur-sm": "blur(4px)",
+      "--kist-blur-md": "blur(8px)",
+      "--kist-blur-lg": "blur(16px)"
+    }
+  },
+
+  "backdrop_filters": { "_status": "none observed" },
+
+  "opacity": {
+    "--kist-opacity-disabled": "0.4",
+    "--kist-opacity-muted":    "0.7"
+  },
+
+  "z_index": {
+    "--kist-z-base":     "1",
+    "--kist-z-dropdown": "100",
+    "--kist-z-sticky":   "500",
+    "--kist-z-header":   "1111",
+    "--kist-z-modal":    "2000",
+    "--kist-z-toast":    "3000",
+    "_evidence": [
+      { "value": "1111", "selector": "header", "property": "z-index", "file": "pages/index/computed.json" }
+    ]
+  },
+
+  "cursors": { "_observed_values": ["auto", "pointer", "text"] }
+}

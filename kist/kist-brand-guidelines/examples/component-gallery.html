@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIST Component Gallery — kist-brand-guidelines</title>
+
+  <link rel="stylesheet" href="../reference/tokens.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: var(--kist-font-sans);
+      font-size: var(--kist-fs-body);
+      font-weight: var(--kist-fw-medium);
+      line-height: var(--kist-lh-tight);
+      color: var(--kist-ink);
+      background: var(--kist-bg-soft);
+    }
+    a { color: var(--kist-link); text-decoration: none; }
+    a:hover { color: var(--kist-link-hover); }
+    .blind { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0; }
+
+    /* Page chrome */
+    .page-header {
+      background: var(--kist-ink); color: var(--kist-surface);
+      padding: 64px 24px;
+      text-align: center;
+    }
+    .page-header h1 {
+      font-family: var(--kist-font-display);
+      font-size: 36px;
+      font-weight: var(--kist-fw-bold);
+      margin: 0 0 var(--kist-space-3) 0;
+      letter-spacing: 0.02em;
+    }
+    .page-header h1 .accent {
+      color: var(--kist-brand-primary-light);
+    }
+    .page-header p {
+      font-family: var(--kist-font-sans);
+      font-size: 15px; opacity: 0.85; margin: 0;
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 48px 24px; }
+
+    .component-section {
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+      box-shadow: var(--kist-shadow-none);
+      padding: var(--kist-space-8);
+      margin-bottom: var(--kist-space-8);
+    }
+    .component-section h2 {
+      font-family: var(--kist-font-display);
+      font-size: 26px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ink);
+      margin: 0 0 var(--kist-space-3) 0;
+      padding-bottom: var(--kist-space-3);
+      border-bottom: 2px solid var(--kist-brand-primary);
+      display: inline-block;
+    }
+    .component-section h3 {
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-text);
+      margin: var(--kist-space-6) 0 var(--kist-space-3) 0;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .component-section p.lede {
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      color: var(--kist-warm-gray);
+      margin: 0 0 var(--kist-space-6) 0;
+      line-height: 1.7;
+      max-width: 720px;
+    }
+    .preview {
+      background: var(--kist-bg-softer);
+      border: 1px dashed var(--kist-border);
+      padding: var(--kist-space-6);
+      display: flex; flex-wrap: wrap; gap: var(--kist-space-3); align-items: center;
+    }
+    .preview--stacked { display: block; }
+    code.token {
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 12px;
+      background: var(--kist-bg-fill-soft);
+      padding: 2px 6px;
+      color: var(--kist-text-strong);
+    }
+
+    /* === Tokens preview === */
+    .swatch-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: var(--kist-space-3);
+    }
+    .swatch {
+      border: 1px solid var(--kist-border-soft);
+      padding: var(--kist-space-3);
+    }
+    .swatch__chip {
+      width: 100%; height: 56px; margin-bottom: var(--kist-space-2);
+    }
+    .swatch__name {
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 11px; color: var(--kist-text);
+    }
+    .swatch__hex {
+      font-family: var(--kist-font-display);
+      font-size: 13px; color: var(--kist-ink); font-weight: var(--kist-fw-bold);
+    }
+
+    /* === Buttons (matching SKILL.md §6.5) === */
+    .kist-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--kist-font-sans);
+      font-weight: var(--kist-fw-medium);
+      font-size: var(--kist-fs-body);
+      line-height: var(--kist-lh-tight);
+      border: 0;
+      border-radius: var(--kist-radius-none);
+      cursor: pointer;
+      transition: var(--kist-transition-base);
+      text-decoration: none;
+    }
+    .kist-btn--primary {
+      height: 45px; padding: 0 24px;
+      background: var(--kist-cta); color: var(--kist-surface);
+      font-family: var(--kist-font-display); font-weight: var(--kist-fw-bold);
+      letter-spacing: 0.04em;
+    }
+    .kist-btn--primary:hover { background: var(--kist-brand-primary-dark); color: var(--kist-surface); }
+    .kist-btn--secondary {
+      height: 45px; padding: 0 20px;
+      background: transparent; color: var(--kist-link);
+      border: 1px solid var(--kist-link);
+    }
+    .kist-btn--secondary:hover { background: var(--kist-link-hover); color: var(--kist-surface); }
+    .kist-btn--gray {
+      height: 45px; padding: 0 20px;
+      background: var(--kist-warm-gray); color: var(--kist-surface);
+    }
+    .kist-btn--gray:hover { background: var(--kist-ink); color: var(--kist-surface); }
+    .kist-btn--icon {
+      width: 40px; height: 40px;
+      background: transparent; border: 1px solid var(--kist-border-soft);
+      color: var(--kist-ink);
+      font-family: var(--kist-font-noto);
+    }
+    .kist-btn--icon:hover { color: var(--kist-brand-primary); border-color: var(--kist-brand-primary); }
+    .kist-btn:disabled, .kist-btn[disabled] {
+      opacity: var(--kist-opacity-disabled); cursor: not-allowed; pointer-events: none;
+    }
+
+    /* === Card === */
+    .card-row {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--kist-space-5);
+    }
+    .kist-card {
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+      padding: var(--kist-space-6);
+      transition: var(--kist-transition-base);
+      color: inherit;
+      display: block;
+    }
+    /* News card 전용 soft shadow + hover diagonal corner frames */
+    .kist-card--news {
+      position: relative;
+      box-shadow: var(--kist-shadow-card);
+    }
+    .kist-card--news::before,
+    .kist-card--news::after {
+      content: ""; position: absolute;
+      width: 0; height: 0;
+      visibility: hidden; transition: var(--kist-transition-base);
+    }
+    .kist-card--news::before {
+      top: -3px; right: 0;
+      border-top: 2px solid var(--kist-ui-accent);
+      border-left: 2px solid var(--kist-ui-accent);
+    }
+    .kist-card--news::after {
+      bottom: 0; left: 0;
+      border-bottom: 2px solid var(--kist-ui-accent);
+      border-right: 2px solid var(--kist-ui-accent);
+    }
+    .kist-card--news:hover::before,
+    .kist-card--news:hover::after {
+      visibility: visible; width: 100%; height: 100%;
+    }
+    .kist-card:hover { color: inherit; }
+    .kist-card__category {
+      font-family: var(--kist-font-display);
+      font-size: 12px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ui-accent);                        /* #D84725 — NOT brand-primary */
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      margin: 0 0 var(--kist-space-3) 0;
+    }
+    .kist-card__title {
+      font-family: var(--kist-font-sans);
+      font-size: 18px; font-weight: var(--kist-fw-bold);
+      line-height: 1.5; color: var(--kist-ink);
+      margin: 0 0 var(--kist-space-3) 0;
+    }
+    .kist-card__excerpt {
+      font-family: var(--kist-font-sans);
+      font-size: 13px; color: var(--kist-warm-gray);
+      line-height: 1.7; margin: 0 0 var(--kist-space-5) 0;
+    }
+    .kist-card__date {
+      font-family: var(--kist-font-display);
+      font-size: 12px; color: var(--kist-text); letter-spacing: 0.06em;
+    }
+    .kist-card--publication .kist-card__thumb {
+      width: 100%; height: 140px; background: var(--kist-bg-fill);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--kist-text-subtle); font-size: 12px;
+      margin-bottom: var(--kist-space-3);
+    }
+    .kist-card--interview .kist-card__thumb {
+      aspect-ratio: 1/1; background: var(--kist-bg-pale);
+      display:flex; align-items:center; justify-content:center;
+      color: var(--kist-text-subtle); font-size:12px;
+      margin-bottom: var(--kist-space-3);
+    }
+
+    /* === Section title === */
+    .kist-section-title.kimm {
+      font-family: var(--kist-font-display);
+      font-size: var(--kist-fs-display);
+      line-height: var(--kist-lh-display);
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ink);
+      margin: 0;
+    }
+    .kist-section-title.kimm::before {
+      content: ''; display: inline-block; width: 28px; height: 4px;
+      background: var(--kist-brand-primary);
+      vertical-align: middle; margin-right: var(--kist-space-3);
+      transform: translateY(-6px);
+    }
+
+    /* === Tabs === */
+    .kist-tabs__list {
+      display: flex; gap: var(--kist-space-8);
+      border-bottom: 1px solid var(--kist-divider);
+      list-style: none; padding: 0; margin: 0;
+    }
+    .kist-tabs__list button {
+      background: transparent; border: 0;
+      color: var(--kist-ink);
+      font-family: var(--kist-font-sans);
+      font-weight: var(--kist-fw-medium);
+      font-size: 18px;
+      padding: 0 0 var(--kist-space-3) 0;
+      cursor: pointer;
+      transition: var(--kist-transition-base);
+      border-bottom: 3px solid transparent;
+      margin-bottom: -1px;
+    }
+    .kist-tabs__list .is-active button {
+      color: var(--kist-brand-primary);
+      font-weight: var(--kist-fw-bold);
+      border-bottom-color: var(--kist-brand-primary);
+    }
+
+    /* === Search input === */
+    .kist-search { display: flex; max-width: 560px; }
+    .kist-search input {
+      flex: 1; height: 56px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-ui-accent);
+      border-radius: var(--kist-radius-none);
+      padding: 0 var(--kist-space-5);
+      font-family: var(--kist-font-sans);
+      font-size: 16px;
+      color: var(--kist-ink);
+      outline: none;
+    }
+    .kist-search input:focus { box-shadow: var(--kist-shadow-focus); }
+    .kist-search button {
+      width: 56px; height: 56px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-ui-accent);
+      border-left: 0;
+      cursor: pointer;
+      border-radius: var(--kist-radius-none);
+      color: var(--kist-ink);
+    }
+
+    /* === Quick menu grid === */
+    .kist-quick-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--kist-space-3);
+      list-style: none; padding: 0; margin: 0;
+    }
+    .kist-quick-grid a {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: var(--kist-space-6) var(--kist-space-3);
+      background: var(--kist-bg-softer);
+      color: var(--kist-ink);
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      border: 1px solid transparent;
+      transition: var(--kist-transition-base);
+      text-align: center;
+    }
+    .kist-quick-grid a::before {
+      content: '◆'; display: block;
+      color: var(--kist-brand-primary);
+      font-size: 22px; margin-bottom: var(--kist-space-2);
+    }
+    .kist-quick-grid a:hover {
+      background: var(--kist-surface);
+      border-color: var(--kist-brand-primary);
+      color: var(--kist-brand-primary);
+    }
+
+    /* === Gradient strip === */
+    .grad-strip {
+      height: 16px;
+      background: linear-gradient(to right, var(--kist-brand-gradient-start, #FF7E00) 0%, var(--kist-brand-primary) 100%);
+    }
+
+    /* === Typography sample === */
+    .type-sample > * { margin: 0 0 var(--kist-space-3) 0; }
+    .type-sample .display {
+      font-family: var(--kist-font-display); font-size: 36px;
+      font-weight: var(--kist-fw-bold); color: var(--kist-ink);
+    }
+    .type-sample .body { font-family: var(--kist-font-sans); font-size: 16px; color: var(--kist-text); line-height: 1.7; }
+    .type-sample .input-size { font-family: var(--kist-font-sans); font-size: 20px; color: var(--kist-ink); }
+    .type-sample .icon-size { font-family: var(--kist-font-noto); font-size: 26px; color: var(--kist-brand-primary); }
+
+    /* === Breadcrumb (.kist-breadcrumb) === */
+    .kist-breadcrumb {
+      display: flex; align-items: stretch;
+      background: var(--kist-ink-bar, #454444);   /* 신규 토큰 — 다크 바 */
+      height: 60px;
+      border-radius: var(--kist-radius-none);
+      box-shadow: var(--kist-shadow-none);
+      list-style: none; padding: 0; margin: 0;
+      color: var(--kist-surface);
+    }
+    .kist-breadcrumb__item {
+      display: flex; align-items: center;
+      padding: 0 var(--kist-space-7);
+      border-left: 1px solid rgba(255,255,255,0.18);
+      color: rgba(255,255,255,0.6);
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+    }
+    .kist-breadcrumb__item:first-child {
+      width: 60px; justify-content: center; padding: 0;
+    }
+    .kist-breadcrumb__item:last-child {
+      border-right: 1px solid rgba(255,255,255,0.18);
+      color: var(--kist-surface);
+      font-weight: var(--kist-fw-medium);
+    }
+    .kist-breadcrumb__item svg { width: 16px; height: 16px; fill: currentColor; }
+    .kist-breadcrumb__item a { color: inherit; }
+    .kist-breadcrumb__item a:hover { color: var(--kist-surface); }
+    .kist-breadcrumb__sep::after {
+      content: '›'; display: inline-block;
+      margin-left: var(--kist-space-3);
+      opacity: 0.5;
+    }
+
+    /* === Sub Navigation (.kist-sub-nav) — 좌측 사이드 메뉴 === */
+    .kist-sub-nav {
+      width: 240px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+      box-shadow: var(--kist-shadow-none);
+    }
+    .kist-sub-nav__head {
+      background: var(--kist-bg-soft, #F6F6F6);
+      padding: var(--kist-space-6);
+      border-bottom: 1px solid var(--kist-border-soft);
+      font-family: var(--kist-font-display);
+      font-size: 20px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ink);
+    }
+    .kist-sub-nav__list { list-style: none; padding: 0; margin: 0; }
+    .kist-sub-nav__item a {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: var(--kist-space-4) var(--kist-space-6);
+      color: var(--kist-text);
+      border-bottom: 1px solid var(--kist-bg-softer, #F5F5F5);
+      border-left: 3px solid transparent;
+      font-size: 15px;
+      transition: var(--kist-transition-base);
+    }
+    .kist-sub-nav__item a:hover {
+      color: var(--kist-brand-primary);
+      background: var(--kist-bg-soft, #F6F6F6);
+    }
+    .kist-sub-nav__item.is-active a {
+      color: var(--kist-brand-primary);
+      font-weight: var(--kist-fw-bold);
+      border-left-color: var(--kist-brand-primary);
+      background: var(--kist-surface);
+    }
+
+    /* === Pagination (.kist-pagination) === */
+    .kist-pagination {
+      display: flex; justify-content: center; align-items: center;
+      list-style: none; padding: 0; margin: 0;
+    }
+    .kist-pagination__item {
+      width: 43px; height: 45px;
+      margin: 0 -1px 0 0;   /* 1px overlap */
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+    }
+    .kist-pagination__item:first-child { border-top-left-radius: 3px; border-bottom-left-radius: 3px; }
+    .kist-pagination__item:last-child  { border-top-right-radius: 3px; border-bottom-right-radius: 3px; }
+    .kist-pagination__link {
+      display: flex; align-items: center; justify-content: center;
+      width: 100%; height: 100%;
+      font-family: var(--kist-font-sans);
+      font-size: 14px; font-weight: var(--kist-fw-regular);
+      color: var(--kist-ink);
+      transition: var(--kist-transition-base);
+    }
+    .kist-pagination__link:hover { color: var(--kist-brand-primary); }
+    .kist-pagination__link.is-active {
+      background: var(--kist-brand-primary);
+      color: var(--kist-surface);
+      font-weight: var(--kist-fw-bold);
+    }
+    .kist-pagination__nav { color: var(--kist-text); }
+
+    /* === Table (.kist-table) === */
+    .kist-table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: var(--kist-radius-none);
+      box-shadow: var(--kist-shadow-none);
+      background: var(--kist-surface);
+      font-family: var(--kist-font-sans);
+      font-size: 16px;
+    }
+    .kist-table--notice { border-top: 2px solid var(--kist-brand-primary); }
+    .kist-table thead th {
+      background: var(--kist-bg-table-header, #F7F6F6);
+      border: 1px solid var(--kist-border-medium, #DCDCDC);
+      padding: 23px 0;
+      font-size: 18px;
+      font-weight: var(--kist-fw-medium);
+      color: var(--kist-ink);
+      text-align: center;
+      vertical-align: middle;
+    }
+    .kist-table tbody td {
+      border: 1px solid var(--kist-border-medium, #DCDCDC);
+      padding: 23px;
+      text-align: center;
+      vertical-align: middle;
+      line-height: 1.5;
+      color: var(--kist-text-strong);
+    }
+    .kist-table tbody tr:nth-child(even) td { background: var(--kist-bg-softer, #F5F5F5); }
+    .kist-table tbody tr:hover td { background: var(--kist-bg-pale); }
+
+    /* === Board List (.kist-board-list) === */
+    .kist-board-list {
+      list-style: none; padding: 0; margin: 0;
+      border-top: 2px solid var(--kist-ink);
+      border-bottom: 1px solid var(--kist-divider);
+      background: var(--kist-surface);
+    }
+    .kist-board-list__item {
+      display: grid;
+      grid-template-columns: 80px 1fr 100px 120px;
+      gap: var(--kist-space-5);
+      align-items: center;
+      padding: var(--kist-space-5) var(--kist-space-6);
+      border-bottom: 1px solid var(--kist-border-soft);
+      transition: var(--kist-transition-base);
+    }
+    .kist-board-list__item:hover { background: var(--kist-bg-soft, #F6F6F6); }
+    .kist-board-list__num {
+      font-family: var(--kist-font-display);
+      font-size: 14px;
+      color: var(--kist-text-subtle);
+      text-align: center;
+    }
+    .kist-board-list__tag {
+      display: inline-block;
+      padding: 4px 10px;
+      border: 1px solid var(--kist-brand-primary);
+      color: var(--kist-brand-primary);
+      font-size: 12px;
+      font-weight: var(--kist-fw-bold);
+      letter-spacing: 0.08em;
+      text-align: center;
+      width: max-content;
+    }
+    .kist-board-list__tag--news { border-color: var(--kist-ui-blue); color: var(--kist-ui-blue); }
+    .kist-board-list__title {
+      color: var(--kist-ink);
+      font-weight: var(--kist-fw-medium);
+      font-size: 15px;
+    }
+    .kist-board-list__item:hover .kist-board-list__title { color: var(--kist-brand-primary); }
+    .kist-board-list__date {
+      font-family: var(--kist-font-display);
+      font-size: 13px;
+      color: var(--kist-text);
+      text-align: right;
+    }
+
+    /* === Popup / Modal (.kist-popup) === */
+    .kist-popup {
+      position: relative;
+      max-width: 640px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.18);   /* 모달은 elevation 허용 */
+      overflow: hidden;
+    }
+    .kist-popup__head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: var(--kist-space-6) var(--kist-space-7);
+      border-bottom: 1px solid var(--kist-divider);
+    }
+    .kist-popup__title {
+      font-family: var(--kist-font-display);
+      font-size: 22px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ink);
+      margin: 0;
+    }
+    .kist-popup__close {
+      width: 32px; height: 32px;
+      background: transparent;
+      border: 0;
+      cursor: pointer;
+      color: var(--kist-ink);
+      font-size: 18px;
+      line-height: 1;
+      transition: var(--kist-transition-base);
+    }
+    .kist-popup__close:hover { color: var(--kist-brand-primary); }
+    .kist-popup__body {
+      padding: var(--kist-space-7);
+      font-size: 15px;
+      color: var(--kist-text);
+      line-height: 1.7;
+    }
+    .kist-popup__body .accent {
+      color: var(--kist-link);
+      font-weight: var(--kist-fw-bold);
+    }
+    .kist-popup__foot {
+      display: flex; gap: var(--kist-space-3); justify-content: flex-end;
+      padding: var(--kist-space-5) var(--kist-space-7);
+      background: var(--kist-bg-soft, #F6F6F6);
+      border-top: 1px solid var(--kist-border-soft);
+    }
+    .kist-popup__demo-stage {
+      position: relative;
+      padding: var(--kist-space-8);
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    /* === Sub-nav demo wrapper === */
+    .subnav-demo {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: var(--kist-space-6);
+      align-items: start;
+    }
+    .subnav-demo__main {
+      padding: var(--kist-space-6);
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-border-soft);
+      color: var(--kist-text);
+      font-size: 14px;
+      line-height: 1.7;
+      min-height: 240px;
+    }
+
+    @media (max-width: 760px) {
+      .card-row { grid-template-columns: 1fr; }
+      .kist-quick-grid { grid-template-columns: repeat(2, 1fr); }
+      .subnav-demo { grid-template-columns: 1fr; }
+      .kist-board-list__item { grid-template-columns: 60px 1fr 90px; }
+      .kist-board-list__date { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="page-header">
+    <h1>KIST <span class="accent">Component Gallery</span></h1>
+    <p>kist-brand-guidelines — sharp + flat + single-primary-red</p>
+  </header>
+
+  <main class="container">
+
+    <!-- 1) Brand swatch -->
+    <section class="component-section">
+      <h2>1. Brand Colors</h2>
+      <p class="lede">KIST 정체성은 단일 RED wordmark(<code class="token">#E03710</code>). 보조 인터랙티브 블루(<code class="token">#2A82D5</code>) + 입력 보더 전용 ui-accent(<code class="token">#D84725</code>)는 명확히 분리한다.</p>
+
+      <div class="swatch-grid">
+        <div class="swatch"><div class="swatch__chip" style="background:#E03710"></div><div class="swatch__name">--kist-brand-primary</div><div class="swatch__hex">#E03710</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#98260F"></div><div class="swatch__name">--kist-brand-primary-dark</div><div class="swatch__hex">#98260F</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#E54125"></div><div class="swatch__name">--kist-brand-primary-light</div><div class="swatch__hex">#E54125</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#2A82D5"></div><div class="swatch__name">--kist-ui-blue</div><div class="swatch__hex">#2A82D5</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#1750A2"></div><div class="swatch__name">--kist-ui-blue-hover</div><div class="swatch__hex">#1750A2</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#D84725"></div><div class="swatch__name">--kist-ui-accent</div><div class="swatch__hex">#D84725</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#000000"></div><div class="swatch__name">--kist-ink</div><div class="swatch__hex">#000000</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#555555"></div><div class="swatch__name">--kist-text</div><div class="swatch__hex">#555555</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#727069"></div><div class="swatch__name">--kist-warm-gray</div><div class="swatch__hex">#727069</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#C8C8C8"></div><div class="swatch__name">--kist-divider</div><div class="swatch__hex">#C8C8C8</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#DDDDDD"></div><div class="swatch__name">--kist-border-soft</div><div class="swatch__hex">#DDDDDD</div></div>
+        <div class="swatch"><div class="swatch__chip" style="background:#F6F6F6"></div><div class="swatch__name">--kist-bg-soft</div><div class="swatch__hex">#F6F6F6</div></div>
+      </div>
+
+      <h3>Signature Gradient</h3>
+      <div class="grad-strip"></div>
+      <p style="font-family:ui-monospace;font-size:12px;color:var(--kist-text);margin-top:8px;">
+        linear-gradient(to right, <code class="token">#FF7E00</code> 0%, <code class="token">#E03710</code> 100%)
+      </p>
+    </section>
+
+    <!-- 2) Typography -->
+    <section class="component-section">
+      <h2>2. Typography</h2>
+      <p class="lede">3개 폰트 패밀리 — GmarketSans(UI/본문) / KIMM_Bold(디스플레이, <code class="token">.kimm</code>) / notokr(icon 버튼). 자체 호스팅이 어려운 환경은 Pretendard + Noto Sans KR로 폴백.</p>
+      <div class="preview preview--stacked type-sample">
+        <p class="display">KIMM_Bold 디스플레이 — 36px / 47lh</p>
+        <p class="body">GmarketSans 본문 — 16px. 한국과학기술연구원은 과학기술을 통해 국가 발전과 인류 번영에 기여하는 정부출연연구기관입니다.</p>
+        <p class="input-size">GmarketSans 입력 — 20px / 43lh</p>
+        <p class="icon-size">notokr 아이콘 — 26px ▷ ⌕ ⌫</p>
+      </div>
+    </section>
+
+    <!-- 3) Buttons -->
+    <section class="component-section">
+      <h2>3. Buttons</h2>
+      <p class="lede">4 변종 — Primary(시그니처 레드 CTA) / Secondary(블루 outline) / Gray(폼 액션) / Icon-only. 모두 직각·플랫.</p>
+
+      <h3>Primary CTA</h3>
+      <div class="preview">
+        <button class="kist-btn kist-btn--primary">KIST 홈페이지</button>
+        <button class="kist-btn kist-btn--primary">자세히 보기</button>
+        <button class="kist-btn kist-btn--primary" disabled>비활성 상태</button>
+      </div>
+
+      <h3>Secondary (Outline)</h3>
+      <div class="preview">
+        <button class="kist-btn kist-btn--secondary">취소</button>
+        <button class="kist-btn kist-btn--secondary">이전 약관 보기</button>
+      </div>
+
+      <h3>Gray (Form action)</h3>
+      <div class="preview">
+        <button class="kist-btn kist-btn--gray">평가하기</button>
+        <button class="kist-btn kist-btn--gray">저장</button>
+      </div>
+
+      <h3>Icon-only</h3>
+      <div class="preview">
+        <button class="kist-btn kist-btn--icon" aria-label="이전"><svg width="16" height="16" viewBox="0 0 24 24"><polyline points="15,6 9,12 15,18" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button class="kist-btn kist-btn--icon" aria-label="다음"><svg width="16" height="16" viewBox="0 0 24 24"><polyline points="9,6 15,12 9,18" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button class="kist-btn kist-btn--icon" aria-label="재생"><svg width="14" height="14" viewBox="0 0 24 24"><polygon points="8,5 19,12 8,19" fill="currentColor"/></svg></button>
+        <button class="kist-btn kist-btn--icon" aria-label="검색"><svg width="16" height="16" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="16" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+    </section>
+
+    <!-- 4) Section title -->
+    <section class="component-section">
+      <h2>4. Section Title</h2>
+      <p class="lede">KIST 메인 섹션 헤더 — KIMM_Bold 36px + 좌측 brand-primary 라인 마커.</p>
+      <div class="preview preview--stacked">
+        <p class="kist-section-title kimm">KIST 소식</p>
+        <p class="kist-section-title kimm" style="margin-top:24px;">QUICK MENU</p>
+      </div>
+    </section>
+
+    <!-- 5) Cards -->
+    <section class="component-section">
+      <h2>5. Cards (3 variants)</h2>
+      <p class="lede">News(텍스트 위주) / Publication(썸네일) / Interview(정사각 썸네일) — 모두 직각·플랫·1px 보더, hover 시 brand-primary 보더로 전환.</p>
+
+      <h3>News card</h3>
+      <div class="card-row">
+        <a href="#" class="kist-card kist-card--news">
+          <p class="kist-card__category">최신연구성과</p>
+          <p class="kist-card__title">양자 비트 상온 동작 세계 최초 구현</p>
+          <p class="kist-card__excerpt">기존 극저온 환경 없이도 안정적인 큐비트 제어가 가능한 새로운 물질 기반 소자.</p>
+          <p class="kist-card__date">2026 - 05 - 09</p>
+        </a>
+        <a href="#" class="kist-card kist-card--news">
+          <p class="kist-card__category">주요행사</p>
+          <p class="kist-card__title">KIST 60주년 비전 컨퍼런스</p>
+          <p class="kist-card__excerpt">국내외 석학 200여 명이 모여 차세대 R&amp;D 전략을 논의.</p>
+          <p class="kist-card__date">2026 - 06 - 14</p>
+        </a>
+        <a href="#" class="kist-card kist-card--news">
+          <p class="kist-card__category">채용공지</p>
+          <p class="kist-card__title">2026 상반기 정규직 공개채용</p>
+          <p class="kist-card__excerpt">AI·바이오·에너지 분야 박사급 연구원 32명 모집.</p>
+          <p class="kist-card__date">2026 - 05 - 03</p>
+        </a>
+      </div>
+
+      <h3>Publication card</h3>
+      <div class="card-row">
+        <a href="#" class="kist-card kist-card--publication">
+          <div class="kist-card__thumb">[썸네일]</div>
+          <p class="kist-card__title">KISToday 2026 Spring</p>
+          <p class="kist-card__date">2026 - 04 - 01</p>
+        </a>
+        <a href="#" class="kist-card kist-card--publication">
+          <div class="kist-card__thumb">[썸네일]</div>
+          <p class="kist-card__title">Defense Tech News Vol. 12</p>
+          <p class="kist-card__date">2026 - 03 - 15</p>
+        </a>
+        <a href="#" class="kist-card kist-card--publication">
+          <div class="kist-card__thumb">[썸네일]</div>
+          <p class="kist-card__title">Annual Research Report 2025</p>
+          <p class="kist-card__date">2026 - 02 - 20</p>
+        </a>
+      </div>
+
+      <h3>Interview card</h3>
+      <div class="card-row">
+        <a href="#" class="kist-card kist-card--interview">
+          <div class="kist-card__thumb">[인물]</div>
+          <p class="kist-card__title">"양자 컴퓨팅은 인내의 과학" — 이○○ 박사 인터뷰</p>
+        </a>
+        <a href="#" class="kist-card kist-card--interview">
+          <div class="kist-card__thumb">[인물]</div>
+          <p class="kist-card__title">차세대 반도체 소재 연구의 최전선 — 김○○ 박사</p>
+        </a>
+        <a href="#" class="kist-card kist-card--interview">
+          <div class="kist-card__thumb">[인물]</div>
+          <p class="kist-card__title">바이오 융합 연구의 길 — 박○○ 박사</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 6) Tabs -->
+    <section class="component-section">
+      <h2>6. Tabs</h2>
+      <p class="lede">active 탭은 brand-primary 텍스트 + 3px 밑줄. inactive는 검정 본문 컬러.</p>
+      <div class="preview preview--stacked">
+        <ul class="kist-tabs__list" role="tablist">
+          <li class="is-active"><button role="tab" aria-selected="true">최신연구성과</button></li>
+          <li><button role="tab" aria-selected="false">주요행사 및 인사동정</button></li>
+          <li><button role="tab" aria-selected="false">일반공지</button></li>
+          <li><button role="tab" aria-selected="false">채용공지</button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7) Form / Search -->
+    <section class="component-section">
+      <h2>7. Search Input</h2>
+      <p class="lede">1px <code class="token">#D84725</code> (ui-accent) 보더 — KIST의 입력 전용 컬러. focus 시 brand-primary 25% alpha의 focus ring.</p>
+      <div class="preview preview--stacked">
+        <div class="kist-search">
+          <input type="text" placeholder="검색어를 입력하세요" aria-label="검색">
+          <button type="button" aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="16" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8) Quick menu -->
+    <section class="component-section">
+      <h2>8. Quick Menu</h2>
+      <p class="lede">메인 페이지의 8칸 아이콘 그리드. hover 시 brand-primary 보더 + 텍스트 컬러.</p>
+      <div class="preview preview--stacked">
+        <ul class="kist-quick-grid">
+          <li><a href="#">분석의뢰</a></li>
+          <li><a href="#">창업지원</a></li>
+          <li><a href="#">기술상담</a></li>
+          <li><a href="#">미래융합 전략센터</a></li>
+          <li><a href="#">견학신청</a></li>
+          <li><a href="#">KIST 미래재단</a></li>
+          <li><a href="#">KIST School</a></li>
+          <li><a href="#">홍릉 강소특구</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 9) Breadcrumb -->
+    <section class="component-section">
+      <h2>9. Breadcrumb</h2>
+      <p class="lede">서브 페이지 상단의 다크 바(<code class="token">#454444</code> = <code class="token">--kist-ink-bar</code>). 1뎁스/2뎁스/3뎁스 분할, 마지막 depth는 흰 텍스트, 그 외 depth는 흰색 60% 알파. 우측에 chevron 드롭다운 트리거.</p>
+      <div class="preview preview--stacked">
+        <ul class="kist-breadcrumb">
+          <li class="kist-breadcrumb__item" aria-label="홈">
+            <a href="#">
+              <svg viewBox="0 0 24 24"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3z" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <li class="kist-breadcrumb__item kist-breadcrumb__sep"><a href="#">소개</a></li>
+          <li class="kist-breadcrumb__item kist-breadcrumb__sep"><a href="#">조직</a></li>
+          <li class="kist-breadcrumb__item">연구본부</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 10) Sub Navigation -->
+    <section class="component-section">
+      <h2>10. Sub Navigation</h2>
+      <p class="lede">서브 페이지의 좌측 사이드 메뉴. active 항목은 brand-primary 좌측 3px 보더 + 텍스트 컬러 강조. hover 시 <code class="token">--kist-bg-soft</code> 배경.</p>
+      <div class="preview preview--stacked">
+        <div class="subnav-demo">
+          <nav class="kist-sub-nav" aria-label="Sub navigation">
+            <p class="kist-sub-nav__head">KIST 소개</p>
+            <ul class="kist-sub-nav__list">
+              <li class="kist-sub-nav__item"><a href="#">원장 인사말</a></li>
+              <li class="kist-sub-nav__item is-active"><a href="#">설립 목적·연혁<span>›</span></a></li>
+              <li class="kist-sub-nav__item"><a href="#">조직도</a></li>
+              <li class="kist-sub-nav__item"><a href="#">CI / BI</a></li>
+              <li class="kist-sub-nav__item"><a href="#">윤리경영</a></li>
+              <li class="kist-sub-nav__item"><a href="#">오시는 길</a></li>
+            </ul>
+          </nav>
+          <div class="subnav-demo__main">
+            <p>KIST는 1966년 정부와 미국의 협력으로 설립된 대한민국 최초의 종합 연구기관입니다. 본 영역은 sub-nav active 항목에 해당하는 본문 자리입니다.</p>
+            <p>좌측 메뉴의 활성 항목은 brand-primary(#E03710)로 표시되며, 좌측 3px 보더가 추가되어 시각적 위계를 명확히 합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11) Board List -->
+    <section class="component-section">
+      <h2>11. Board List</h2>
+      <p class="lede">공지/소식 페이지의 게시물 목록. 상단 굵은 검정 보더, 행 hover 시 <code class="token">--kist-bg-soft</code> 배경. 좌측 분류 태그는 outline 형태(brand-primary 또는 ui-blue).</p>
+      <div class="preview preview--stacked">
+        <ul class="kist-board-list">
+          <li class="kist-board-list__item">
+            <span class="kist-board-list__num">128</span>
+            <span class="kist-board-list__tag">채용공지</span>
+            <span class="kist-board-list__title">2026년 상반기 KIST 연구원 정규직 공개채용 안내</span>
+            <span class="kist-board-list__date">2026 - 05 - 03</span>
+          </li>
+          <li class="kist-board-list__item">
+            <span class="kist-board-list__num">127</span>
+            <span class="kist-board-list__tag kist-board-list__tag--news">일반공지</span>
+            <span class="kist-board-list__title">KIST 60주년 비전 컨퍼런스 사전 등록 안내</span>
+            <span class="kist-board-list__date">2026 - 04 - 28</span>
+          </li>
+          <li class="kist-board-list__item">
+            <span class="kist-board-list__num">126</span>
+            <span class="kist-board-list__tag">사업공고</span>
+            <span class="kist-board-list__title">2026 KIST-산학 협력 R&amp;D 과제 공모</span>
+            <span class="kist-board-list__date">2026 - 04 - 20</span>
+          </li>
+          <li class="kist-board-list__item">
+            <span class="kist-board-list__num">125</span>
+            <span class="kist-board-list__tag kist-board-list__tag--news">일반공지</span>
+            <span class="kist-board-list__title">홍릉 강소연구개발특구 연구장비 공동활용 안내</span>
+            <span class="kist-board-list__date">2026 - 04 - 15</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 12) Pagination -->
+    <section class="component-section">
+      <h2>12. Pagination</h2>
+      <p class="lede">목록 페이지 하단 페이지네이션. 43×45 직각 셀(외곽 corner만 3px), active 셀은 <code class="token">--kist-brand-primary</code> 채움 + 흰 텍스트. prev/next는 동일 셀 안에 화살표 글리프.</p>
+      <div class="preview preview--stacked">
+        <ul class="kist-pagination">
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link kist-pagination__nav" aria-label="처음">«</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link kist-pagination__nav" aria-label="이전">‹</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link">1</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link is-active" aria-current="page">2</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link">3</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link">4</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link">5</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link kist-pagination__nav" aria-label="다음">›</a></li>
+          <li class="kist-pagination__item"><a href="#" class="kist-pagination__link kist-pagination__nav" aria-label="끝">»</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 13) Table -->
+    <section class="component-section">
+      <h2>13. Table</h2>
+      <p class="lede">CMS 기본 데이터 표(<code class="token">.table_basic</code>) — th padding 23px, head bg <code class="token">--kist-bg-table-header</code>(#F7F6F6), 보더 1px <code class="token">--kist-border-medium</code>(#DCDCDC). <code class="token">.kist-table--notice</code> 변종은 brand-primary 2px top 보더로 강조.</p>
+      <div class="preview preview--stacked">
+        <table class="kist-table kist-table--notice">
+          <caption class="blind">최근 공지사항 (예시)</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width:80px;">번호</th>
+              <th scope="col" style="width:120px;">분류</th>
+              <th scope="col">제목</th>
+              <th scope="col" style="width:140px;">담당부서</th>
+              <th scope="col" style="width:140px;">등록일</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>128</td>
+              <td>채용공지</td>
+              <td>2026년 상반기 KIST 연구원 정규직 공개채용</td>
+              <td>인사팀</td>
+              <td>2026 - 05 - 03</td>
+            </tr>
+            <tr>
+              <td>127</td>
+              <td>일반공지</td>
+              <td>KIST 60주년 비전 컨퍼런스 사전 등록</td>
+              <td>홍보팀</td>
+              <td>2026 - 04 - 28</td>
+            </tr>
+            <tr>
+              <td>126</td>
+              <td>사업공고</td>
+              <td>2026 KIST-산학 협력 R&amp;D 과제 공모</td>
+              <td>기획예산부</td>
+              <td>2026 - 04 - 20</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 14) Popup / Modal -->
+    <section class="component-section">
+      <h2>14. Popup / Modal</h2>
+      <p class="lede">푸터 약관/방침 링크에서 호출되는 모달. head + body + foot의 3-stack 구조. 모달은 chrome 예외로 elevation 그림자 허용(<code class="token">0 18px 48px rgba(0,0,0,0.18)</code>).</p>
+      <div class="preview preview--stacked">
+        <div class="kist-popup__demo-stage">
+          <div class="kist-popup" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+            <header class="kist-popup__head">
+              <h3 id="popup-title" class="kist-popup__title">개인정보처리방침</h3>
+              <button type="button" class="kist-popup__close" aria-label="닫기">
+                <svg width="18" height="18" viewBox="0 0 24 24"><line x1="6" y1="6" x2="18" y2="18" stroke="currentColor" stroke-width="2"/><line x1="6" y1="18" x2="18" y2="6" stroke="currentColor" stroke-width="2"/></svg>
+              </button>
+            </header>
+            <div class="kist-popup__body">
+              <p><span class="accent">한국과학기술연구원</span>은 개인정보보호법 등 관련 법령에 따라 이용자의 개인정보를 보호하고 권익을 보장하기 위해 다음의 방침을 두고 있습니다.</p>
+              <p>본 모달은 sharp(<code class="token">--kist-radius-none</code>) 직각 + 1px <code class="token">--kist-border-soft</code> 보더를 유지하며, 일반 카드와 달리 elevation 그림자가 허용되는 유일한 예외 컴포넌트입니다.</p>
+            </div>
+            <footer class="kist-popup__foot">
+              <button type="button" class="kist-btn kist-btn--secondary">이전 약관 보기</button>
+              <button type="button" class="kist-btn kist-btn--primary">동의합니다</button>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer style="padding:24px;text-align:center;font-size:12px;color:var(--kist-warm-gray);background:var(--kist-bg-soft);border-top:1px solid var(--kist-divider);">
+    본 페이지는 <strong>kist-brand-guidelines</strong> 스킬의 컴포넌트 갤러리 예시입니다. KIST 공식 산출물이 아닙니다.
+  </footer>
+
+</body>
+</html>

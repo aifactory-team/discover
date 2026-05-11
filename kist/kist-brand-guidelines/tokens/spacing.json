@@ -1,0 +1,58 @@
+{
+  "_meta": {
+    "extracted_from": "_workspace/01_raw/css/*.css (KIST-authored) + _workspace/01_raw/pages/*/computed.json + named CSS vars",
+    "extraction_date": "2026-05-12",
+    "revision": 2,
+    "revision_note": "PASS-2 update. Frequencies from real CSS: padding 0(40), 20px(33), 30px(15), 10px(13), 15px(11), 5px(11), 25px(6), 40px(6). Also discovered named layout-grid CSS vars: --h_gap (30-50px), --h_box (60-80px), --v_gap (20-40px), --box02 (240-285px)."
+  },
+
+  "scale": {
+    "--kist-space-0":   "0px",
+    "--kist-space-1":   "4px",
+    "--kist-space-px":  "5px",
+    "--kist-space-2":   "8px",
+    "--kist-space-3":   "10px",
+    "--kist-space-4":   "12px",
+    "--kist-space-5":   "15px",
+    "--kist-space-6":   "16px",
+    "--kist-space-7":   "20px",
+    "--kist-space-8":   "25px",
+    "--kist-space-9":   "30px",
+    "--kist-space-10":  "40px",
+    "--kist-space-12":  "48px",
+    "--kist-space-16":  "64px",
+    "--kist-space-20":  "80px"
+  },
+
+  "aliases": {
+    "xs":  "--kist-space-1",
+    "sm":  "--kist-space-2",
+    "md":  "--kist-space-6",
+    "lg":  "--kist-space-7",
+    "xl":  "--kist-space-9",
+    "2xl": "--kist-space-12",
+    "3xl": "--kist-space-16"
+  },
+
+  "evidence": [
+    { "value": "0",     "frequency": 40, "where": "padding reset (most common)" },
+    { "value": "20px",  "frequency": 33, "where": "padding:20px (17), padding:20px 0 (16) — KIST's primary spacing unit" },
+    { "value": "30px",  "frequency": 15, "where": "padding:30px — secondary spacing unit" },
+    { "value": "10px",  "frequency": 22, "where": "padding:10px (13), padding:10px 0 (9)" },
+    { "value": "15px",  "frequency": 11, "where": "padding:15px" },
+    { "value": "5px",   "frequency": 11, "where": "padding:0 0 5px 0 (13), padding:5px 0 0 0 (9)" },
+    { "value": "25px",  "frequency": 6,  "where": "padding:25px 0 + header.padding-top, .btn.margin-top" },
+    { "value": "40px",  "frequency": 6,  "where": "padding:40px 0" }
+  ],
+
+  "kist_grid_vars": {
+    "_note": "KIST defines its own layout-grid CSS variables for specific components. These are NOT generic spacing — they're component-grid dimensions.",
+    "--kist-h-gap":       { "value": "30px", "raw": ["--h_gap: 30px / 50px"], "role": "horizontal gap between grid cells" },
+    "--kist-h-gap-half":  { "value": "calc(var(--kist-h-gap) / 2)", "raw": ["--h_gap2"], "role": "half of --kist-h-gap" },
+    "--kist-h-gap-tight": { "value": "8px", "raw": ["--h_gap01: 8px"], "role": "tight horizontal gap" },
+    "--kist-h-box":       { "value": "60px", "raw": ["--h_box: 60px / 80px / 50px"], "role": "fixed height/width of grid box units" },
+    "--kist-v-gap":       { "value": "20px", "raw": ["--v_gap: 20px"], "role": "vertical gap between rows" },
+    "--kist-v-gap-lg":    { "value": "40px", "raw": ["--v_gap02: 40px"], "role": "large vertical gap" },
+    "--kist-box-w":       { "value": "240px", "raw": ["--box02: 240px / 285px"], "role": "fixed width of card boxes" }
+  }
+}

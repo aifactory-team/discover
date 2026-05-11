@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KIST Signature Page Example — kist-brand-guidelines</title>
+
+  <!-- KIST 디자인 토큰 (CSS 변수 단일 import) -->
+  <link rel="stylesheet" href="../reference/tokens.css">
+
+  <!-- 폰트: GmarketSans/KIMM_Bold가 없는 환경을 위한 합법 폴백 (Pretendard + Noto Sans KR) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ============================================================
+       KIST Signature Page — sharp + flat + single-primary-red
+       모든 디자인 결정은 ../SKILL.md 의 11 섹션을 따른다.
+       ============================================================ */
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--kist-font-sans);
+      font-size: var(--kist-fs-body);
+      font-weight: var(--kist-fw-medium);
+      line-height: var(--kist-lh-tight);
+      color: var(--kist-ink);
+      background: var(--kist-surface);
+    }
+
+    a { color: var(--kist-link); text-decoration: none; }
+    a:hover { color: var(--kist-link-hover); }
+    .blind { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* === Layout container === */
+    .kist-container { max-width: 1400px; margin: 0 auto; padding: 0 24px; }
+
+    /* ====================================================
+       1. Header / GNB
+       ==================================================== */
+    .kist-header {
+      position: relative;
+      width: 100%;
+      background: var(--kist-surface);
+      border-bottom: 1px solid var(--kist-divider);
+      z-index: var(--kist-z-header);
+    }
+    .kist-header__top {
+      background: var(--kist-ink);
+      color: var(--kist-surface);
+    }
+    .kist-header__top-inner {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: var(--kist-space-6);
+      padding: var(--kist-space-2) 24px;
+      font-size: 13px;
+    }
+    .kist-header__sns { display: flex; gap: var(--kist-space-3); list-style: none; padding: 0; margin: 0; }
+    .kist-header__sns a {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 22px; height: 22px; color: var(--kist-surface);
+    }
+    .kist-header__sns svg { width: 18px; height: 18px; fill: currentColor; }
+    .kist-header__lang { color: var(--kist-surface); font-weight: var(--kist-fw-medium); }
+    .kist-header__lang:hover { color: var(--kist-surface); opacity: var(--kist-opacity-muted); }
+
+    .kist-header__bot-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: var(--kist-space-7) 24px;
+      gap: var(--kist-space-8);
+    }
+    .kist-header__logo { display: flex; align-items: center; }
+    .kist-header__logo .logotype {
+      font-family: var(--kist-font-display);
+      font-size: 28px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-brand-primary);
+      letter-spacing: 0.04em;
+    }
+    .kist-header__logo .logotype small {
+      font-family: var(--kist-font-sans);
+      font-size: 11px;
+      color: var(--kist-warm-gray);
+      letter-spacing: 0.16em;
+      display: block;
+      margin-top: 2px;
+    }
+    .kist-header__nav ul {
+      display: flex; gap: var(--kist-space-8); list-style: none; padding: 0; margin: 0;
+    }
+    .kist-header__nav a {
+      color: var(--kist-ink);
+      font-family: var(--kist-font-sans);
+      font-weight: var(--kist-fw-medium);
+      font-size: var(--kist-fs-body);
+      padding: var(--kist-space-3) 0;
+      transition: var(--kist-transition-base);
+    }
+    .kist-header__nav a:hover { color: var(--kist-brand-primary); }
+    .kist-header__nav .is-active {
+      color: var(--kist-brand-primary);
+      font-weight: var(--kist-fw-bold);
+      border-bottom: 3px solid var(--kist-brand-primary);
+    }
+    .kist-header__util { display: flex; gap: var(--kist-space-3); }
+    .kist-header__util button {
+      width: 40px; height: 40px;
+      background: transparent;
+      border: 1px solid var(--kist-border-soft);
+      border-radius: var(--kist-radius-none);
+      cursor: pointer;
+      color: var(--kist-ink);
+      transition: var(--kist-transition-base);
+    }
+    .kist-header__util button:hover { color: var(--kist-brand-primary); border-color: var(--kist-brand-primary); }
+
+    /* ====================================================
+       2. Hero
+       ==================================================== */
+    .kist-hero {
+      position: relative;
+      width: 100%;
+      min-height: 560px;
+      background-color: var(--kist-ink);
+      background-image:
+        linear-gradient(135deg, rgba(0,0,0,0.55) 0%, rgba(224,55,16,0.25) 70%, rgba(255,126,0,0.20) 100%),
+        radial-gradient(circle at 75% 30%, rgba(255,126,0,0.35) 0%, transparent 50%);
+      overflow: hidden;
+    }
+    .kist-hero__inner {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 96px 24px 64px;
+      color: var(--kist-surface);
+    }
+    .kist-hero__eyebrow {
+      display: inline-block;
+      font-family: var(--kist-font-display);
+      font-size: 13px;
+      letter-spacing: 0.24em;
+      color: var(--kist-surface);
+      background: linear-gradient(to right, var(--kist-brand-gradient-start, #FF7E00) 0%, var(--kist-brand-primary) 100%);
+      padding: 6px 12px;
+      margin-bottom: var(--kist-space-5);
+    }
+    .kist-hero__title {
+      font-family: var(--kist-font-display);
+      font-size: 52px;
+      font-weight: var(--kist-fw-bold);
+      line-height: 1.2;
+      color: var(--kist-surface);
+      margin: 0 0 var(--kist-space-5) 0;
+      max-width: 820px;
+    }
+    .kist-hero__title em {
+      font-style: normal;
+      color: var(--kist-brand-primary-light);
+    }
+    .kist-hero__subtitle {
+      font-family: var(--kist-font-sans);
+      font-size: 18px;
+      font-weight: var(--kist-fw-regular);
+      color: var(--kist-surface);
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 0 0 var(--kist-space-8) 0;
+      line-height: 1.6;
+    }
+    .kist-hero__cta-group { display: flex; gap: var(--kist-space-3); flex-wrap: wrap; align-items: center; }
+
+    .kist-hero__search {
+      position: absolute;
+      right: 24px;
+      bottom: 32px;
+      max-width: 480px;
+      width: 100%;
+    }
+    .kist-hero__search-label {
+      font-family: var(--kist-font-display);
+      font-size: 22px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-surface);
+      letter-spacing: 0.16em;
+      margin: 0 0 var(--kist-space-2) 0;
+    }
+    .kist-search { display: flex; }
+    .kist-search input {
+      flex: 1;
+      height: 56px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-ui-accent);
+      border-radius: var(--kist-radius-none);
+      padding: 0 var(--kist-space-5);
+      font-family: var(--kist-font-sans);
+      font-size: 16px;
+      color: var(--kist-ink);
+      outline: none;
+    }
+    .kist-search input:focus { box-shadow: var(--kist-shadow-focus); }
+    .kist-search button {
+      width: 56px; height: 56px;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-ui-accent);
+      border-left: 0;
+      border-radius: var(--kist-radius-none);
+      color: var(--kist-ink);
+      cursor: pointer;
+      font-size: 20px;
+    }
+    .kist-hashtags { margin-top: var(--kist-space-3); display: flex; gap: var(--kist-space-2); flex-wrap: wrap; }
+    .kist-hashtags a {
+      color: var(--kist-surface);
+      background: rgba(255,255,255,0.12);
+      padding: 4px 10px;
+      font-size: 13px;
+      backdrop-filter: blur(2px);
+    }
+    .kist-hashtags a:hover { background: rgba(255,255,255,0.25); color: var(--kist-surface); }
+
+    /* ====================================================
+       3. Section + Section Title
+       ==================================================== */
+    .kist-section { padding: 80px 0; }
+    .kist-section--soft { background: var(--kist-bg-soft); }
+    .kist-section-head {
+      display: flex; align-items: baseline; justify-content: space-between;
+      margin-bottom: var(--kist-space-8);
+    }
+    .kist-section-title.kimm {
+      font-family: var(--kist-font-display);
+      font-size: var(--kist-fs-display);
+      line-height: var(--kist-lh-display);
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ink);
+      margin: 0;
+    }
+    .kist-section-title.kimm::before {
+      content: '';
+      display: inline-block;
+      width: 28px; height: 4px;
+      background: var(--kist-brand-primary);
+      vertical-align: middle;
+      margin-right: var(--kist-space-3);
+      transform: translateY(-6px);
+    }
+    .kist-section-link {
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      color: var(--kist-text);
+    }
+    .kist-section-link:hover { color: var(--kist-brand-primary); }
+
+    /* ====================================================
+       4. Cards (News variant)
+       ==================================================== */
+    .kist-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--kist-space-6);
+    }
+    .kist-card {
+      position: relative;
+      background: var(--kist-surface);
+      border: 1px solid var(--kist-divider);
+      border-radius: var(--kist-radius-none);
+      box-shadow: var(--kist-shadow-card);                /* news card soft shadow exception */
+      padding: var(--kist-space-7);
+      transition: var(--kist-transition-base);
+      display: block;
+      color: inherit;
+    }
+    .kist-card::before,
+    .kist-card::after {
+      content: ""; position: absolute;
+      width: 0; height: 0;
+      visibility: hidden; transition: var(--kist-transition-base);
+    }
+    .kist-card::before {
+      top: -3px; right: 0;
+      border-top: 2px solid var(--kist-ui-accent);
+      border-left: 2px solid var(--kist-ui-accent);
+    }
+    .kist-card::after {
+      bottom: 0; left: 0;
+      border-bottom: 2px solid var(--kist-ui-accent);
+      border-right: 2px solid var(--kist-ui-accent);
+    }
+    .kist-card:hover::before,
+    .kist-card:hover::after {
+      visibility: visible; width: 100%; height: 100%;
+    }
+    .kist-card:hover {
+      color: inherit;
+    }
+    .kist-card__category {
+      font-family: var(--kist-font-display);
+      font-size: 13px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-ui-accent);                       /* #D84725 — NOT brand-primary */
+      letter-spacing: 0.12em;
+      margin: 0 0 var(--kist-space-3) 0;
+      text-transform: uppercase;
+    }
+    .kist-card__title {
+      font-family: var(--kist-font-sans);
+      font-size: 20px;
+      font-weight: var(--kist-fw-bold);
+      line-height: 1.5;
+      color: var(--kist-ink);
+      margin: 0 0 var(--kist-space-3) 0;
+    }
+    .kist-card__excerpt {
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      color: var(--kist-warm-gray);
+      line-height: 1.7;
+      margin: 0 0 var(--kist-space-6) 0;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .kist-card__date {
+      font-family: var(--kist-font-display);
+      font-size: 13px;
+      color: var(--kist-text);
+      letter-spacing: 0.06em;
+    }
+
+    /* ====================================================
+       5. Buttons
+       ==================================================== */
+    .kist-btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      font-family: var(--kist-font-sans);
+      font-weight: var(--kist-fw-medium);
+      font-size: var(--kist-fs-body);
+      line-height: var(--kist-lh-tight);
+      border: 0;
+      border-radius: var(--kist-radius-none);
+      cursor: pointer;
+      transition: var(--kist-transition-base);
+      text-decoration: none;
+    }
+    .kist-btn--primary {
+      height: 48px;
+      padding: 0 28px;
+      background: var(--kist-cta);
+      color: var(--kist-surface);
+      font-family: var(--kist-font-display);
+      font-weight: var(--kist-fw-bold);
+      letter-spacing: 0.04em;
+    }
+    .kist-btn--primary:hover { background: var(--kist-brand-primary-dark); color: var(--kist-surface); }
+    .kist-btn--ghost-light {
+      height: 48px; padding: 0 24px;
+      background: transparent;
+      color: var(--kist-surface);
+      border: 1px solid rgba(255,255,255,0.6);
+    }
+    .kist-btn--ghost-light:hover { background: var(--kist-surface); color: var(--kist-ink); }
+
+    /* ====================================================
+       6. Footer
+       ==================================================== */
+    .kist-footer {
+      border-top: 1px solid var(--kist-divider);
+      background: var(--kist-surface);
+      padding: 48px 0 32px;
+      color: var(--kist-ink);
+    }
+    .kist-footer__inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: var(--kist-space-12);
+    }
+    .kist-footer__policy {
+      display: flex; gap: var(--kist-space-6); flex-wrap: wrap;
+      list-style: none; padding: 0; margin: 0 0 var(--kist-space-8) 0;
+      font-size: 14px;
+    }
+    .kist-footer__policy a { color: var(--kist-ink); }
+    .kist-footer__policy a:hover { color: var(--kist-brand-primary); }
+    .kist-footer__policy a strong { font-weight: var(--kist-fw-bold); }
+
+    .kist-footer__brand .logotype {
+      font-family: var(--kist-font-display);
+      font-size: 24px;
+      font-weight: var(--kist-fw-bold);
+      color: var(--kist-divider);
+      letter-spacing: 0.06em;
+      display: block;
+      margin-bottom: var(--kist-space-3);
+    }
+    .kist-footer__brand p {
+      margin: 0; font-size: 14px; color: var(--kist-text);
+      line-height: 1.8;
+    }
+    .kist-footer__copyright {
+      color: var(--kist-warm-gray) !important;
+      font-size: 12px !important;
+      margin-top: var(--kist-space-3) !important;
+    }
+
+    .kist-footer__right { display: flex; flex-direction: column; gap: var(--kist-space-5); }
+    .kist-footer__family {
+      background: transparent;
+      border: 1px solid var(--kist-border);
+      padding: var(--kist-space-3) var(--kist-space-4);
+      font-family: var(--kist-font-sans);
+      font-size: 14px;
+      color: var(--kist-ink);
+      cursor: pointer;
+      border-radius: var(--kist-radius-none);
+      text-align: left;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .kist-footer__family:hover { border-color: var(--kist-brand-primary); color: var(--kist-brand-primary); }
+    .kist-footer__sns,
+    .kist-footer__certs { display: flex; gap: var(--kist-space-3); list-style: none; padding: 0; margin: 0; }
+    .kist-footer__sns a {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 36px; height: 36px;
+      background: var(--kist-bg-fill);
+      color: var(--kist-ink);
+    }
+    .kist-footer__sns a:hover { background: var(--kist-brand-primary); color: var(--kist-surface); }
+    .kist-footer__sns svg, .kist-footer__certs svg { width: 18px; height: 18px; fill: currentColor; }
+    .kist-footer__certs li {
+      width: 48px; height: 48px;
+      background: var(--kist-bg-pale);
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 10px; font-family: var(--kist-font-display);
+      color: var(--kist-text); text-align: center;
+      letter-spacing: 0.04em;
+    }
+
+    /* ====================================================
+       Responsive
+       ==================================================== */
+    @media (max-width: 960px) {
+      .kist-hero__inner { padding-top: 64px; padding-bottom: 240px; }
+      .kist-hero__title { font-size: 36px; }
+      .kist-hero__search { left: 24px; right: 24px; max-width: none; }
+      .kist-card-grid { grid-template-columns: 1fr; }
+      .kist-footer__inner { grid-template-columns: 1fr; }
+      .kist-header__nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================
+       Header / GNB
+       ===================================================== -->
+  <header class="kist-header">
+    <div class="kist-header__top">
+      <div class="kist-header__top-inner kist-container">
+        <ul class="kist-header__sns">
+          <li><a href="#" aria-label="블로그"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="10" fill="currentColor">B</text></svg></a></li>
+          <li><a href="#" aria-label="유튜브"><svg viewBox="0 0 24 24"><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg></a></li>
+          <li><a href="#" aria-label="인스타그램"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
+          <li><a href="#" aria-label="페이스북"><svg viewBox="0 0 24 24"><path d="M14 8h-2V6c0-.6.4-1 1-1h1V2h-2c-1.7 0-3 1.3-3 3v3H8v3h2v8h3v-8h2l1-3z" fill="currentColor"/></svg></a></li>
+        </ul>
+        <a href="#" class="kist-header__lang">ENGLISH</a>
+      </div>
+    </div>
+    <div class="kist-header__bot-inner kist-container">
+      <h1 class="kist-header__logo">
+        <a href="/" style="display:flex; align-items:center;">
+          <span class="logotype">KIST<small>KOREA INSTITUTE OF SCIENCE AND TECHNOLOGY</small></span>
+        </a>
+      </h1>
+      <nav class="kist-header__nav" aria-label="Global">
+        <ul>
+          <li><a href="#" class="is-active">연구</a></li>
+          <li><a href="#">소개</a></li>
+          <li><a href="#">소식</a></li>
+          <li><a href="#">홍보</a></li>
+          <li><a href="#">참여</a></li>
+        </ul>
+      </nav>
+      <div class="kist-header__util">
+        <button type="button" aria-label="검색"><svg width="18" height="18" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="16" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg></button>
+        <button type="button" aria-label="전체메뉴"><svg width="18" height="18" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="2"/><line x1="3" y1="12" x2="21" y2="12" stroke="currentColor" stroke-width="2"/><line x1="3" y1="18" x2="21" y2="18" stroke="currentColor" stroke-width="2"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       Hero — 풀와이드 + 우측 하단 검색
+       ===================================================== -->
+  <section class="kist-hero">
+    <div class="kist-hero__inner">
+      <span class="kist-hero__eyebrow">KIST · SCIENCE FOR TOMORROW</span>
+      <h2 class="kist-hero__title">
+        과학기술로 여는<br>
+        <em>대한민국의 미래</em>
+      </h2>
+      <p class="kist-hero__subtitle">
+        한국과학기술연구원(KIST)은 1966년 설립 이래 양자·반도체·바이오·인공지능 등 미래 핵심 기술 분야에서
+        세계 최고 수준의 연구 성과를 만들어 왔습니다.
+      </p>
+      <div class="kist-hero__cta-group">
+        <a href="#" class="kist-btn kist-btn--primary">KIST 홈페이지 바로가기</a>
+        <a href="#" class="kist-btn kist-btn--ghost-light">60주년 기념 사이트</a>
+      </div>
+    </div>
+
+    <div class="kist-hero__search kist-container" style="padding:0;">
+      <p class="kist-hero__search-label">SEARCH</p>
+      <div class="kist-search">
+        <input type="text" placeholder="연구 분야·뉴스·인물을 검색하세요" aria-label="통합검색">
+        <button type="button" aria-label="검색">
+          <svg width="20" height="20" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6" fill="none" stroke="currentColor" stroke-width="2"/><line x1="16" y1="16" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </div>
+      <div class="kist-hashtags">
+        <a href="#">#양자기술</a>
+        <a href="#">#반도체</a>
+        <a href="#">#바이오</a>
+        <a href="#">#AI</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       KIST 소식 — 카드 3개
+       ===================================================== -->
+  <section class="kist-section">
+    <div class="kist-container">
+      <div class="kist-section-head">
+        <p class="kist-section-title kimm">KIST 소식</p>
+        <a href="#" class="kist-section-link">전체보기 →</a>
+      </div>
+      <div class="kist-card-grid">
+
+        <a href="#" class="kist-card">
+          <p class="kist-card__category">최신연구성과</p>
+          <p class="kist-card__title">상온에서 동작하는 양자 비트, KIST 연구진이 세계 최초로 구현</p>
+          <p class="kist-card__excerpt">기존의 극저온 환경 없이도 안정적인 큐비트 제어가 가능한 새로운 물질 기반 양자 소자를 발표했다.</p>
+          <p class="kist-card__date">2026 - 05 - 09</p>
+        </a>
+
+        <a href="#" class="kist-card">
+          <p class="kist-card__category">주요행사</p>
+          <p class="kist-card__title">KIST 60주년 비전 컨퍼런스 — Science for Tomorrow</p>
+          <p class="kist-card__excerpt">국내외 석학 200여 명이 모여 차세대 R&amp;D 전략과 글로벌 협력 의제를 논의한다.</p>
+          <p class="kist-card__date">2026 - 06 - 14</p>
+        </a>
+
+        <a href="#" class="kist-card">
+          <p class="kist-card__category">채용공지</p>
+          <p class="kist-card__title">2026년 상반기 KIST 연구원 정규직 공개채용</p>
+          <p class="kist-card__excerpt">인공지능·바이오·에너지 분야 박사급 연구원 32명을 모집한다.</p>
+          <p class="kist-card__date">2026 - 05 - 03</p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       Footer
+       ===================================================== -->
+  <footer class="kist-footer">
+    <div class="kist-container">
+      <ul class="kist-footer__policy">
+        <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+        <li><a href="#">이메일무단수집거부</a></li>
+        <li><a href="#">소비자안내</a></li>
+        <li><a href="#">고객헌장</a></li>
+        <li><a href="#">서비스이행표준</a></li>
+        <li><a href="#">정보만족도</a></li>
+      </ul>
+
+      <div class="kist-footer__inner">
+        <div class="kist-footer__brand">
+          <span class="logotype">KIST</span>
+          <p>서울특별시 성북구 화랑로14길 5 (02792)</p>
+          <p>대표전화: 02-958-5114 / 팩스: 02-958-5089</p>
+          <p class="kist-footer__copyright">COPYRIGHT © 2026 KOREA INSTITUTE OF SCIENCE AND TECHNOLOGY. ALL RIGHTS RESERVED.</p>
+          <p class="kist-footer__copyright" style="margin-top:8px !important;"><em>본 페이지는 kist-brand-guidelines 스킬의 시그니처 예시이며, KIST 공식 산출물이 아닙니다.</em></p>
+        </div>
+
+        <div class="kist-footer__right">
+          <button type="button" class="kist-footer__family"><span>Family Site</span><span>▾</span></button>
+          <ul class="kist-footer__sns" aria-label="SNS">
+            <li><a href="#" aria-label="페이스북"><svg viewBox="0 0 24 24"><path d="M14 8h-2V6c0-.6.4-1 1-1h1V2h-2c-1.7 0-3 1.3-3 3v3H8v3h2v8h3v-8h2l1-3z" fill="currentColor"/></svg></a></li>
+            <li><a href="#" aria-label="유튜브"><svg viewBox="0 0 24 24"><polygon points="10,8 16,12 10,16" fill="currentColor"/></svg></a></li>
+            <li><a href="#" aria-label="인스타그램"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
+            <li><a href="#" aria-label="블로그"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" text-anchor="middle" font-size="10" fill="currentColor">B</text></svg></a></li>
+          </ul>
+          <ul class="kist-footer__certs" aria-label="인증">
+            <li>웹<br>접근성</li>
+            <li>iECO<br>AWARD</li>
+            <li>WEB<br>AWARD</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
