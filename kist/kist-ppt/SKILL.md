@@ -65,7 +65,7 @@ KIST(한국과학기술연구원) 공식 발표자료를 `KIST_template.pptx`의
 
 ## 사전 요구사항
 
-- `KIST_template.pptx` 파일이 작업 디렉토리 또는 `~/assets/kist/`에 존재
+- `KIST_template.pptx` 파일이 작업 디렉토리 또는 `assets/`에 존재
 - 시스템 의존성:
   - Python: `python-pptx`, `markitdown[pptx]`, `Pillow`, `defusedxml`
   - 시스템: `libreoffice` (soffice), `poppler-utils` (pdftoppm)
